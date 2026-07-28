@@ -411,3 +411,326 @@ button {
     grid-template-columns: 1fr;
   }
 }
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  margin-bottom: 20px;
+  padding: 5px;
+  border: 1px solid #303a35;
+  border-radius: 16px;
+  background: #181e1b;
+}
+
+.tabs button {
+  min-height: 46px;
+  padding: 8px;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: #9ca8a2;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tabs button.active {
+  background: #62d697;
+  color: #102018;
+}
+
+.meals-tab {
+  display: grid;
+  gap: 18px;
+}
+
+.daily-calorie-card {
+  padding: 20px;
+  border: 1px solid #354039;
+  border-radius: 20px;
+  background: rgba(28, 34, 31, 0.92);
+}
+
+.daily-calorie-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.daily-calorie-header > div {
+  display: grid;
+  gap: 7px;
+}
+
+.daily-calorie-header span {
+  color: #aeb8b3;
+  font-size: 14px;
+}
+
+.daily-calorie-header strong {
+  font-size: 22px;
+}
+
+.daily-calorie-header small {
+  color: #62d697;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.custom-progress {
+  width: 100%;
+  height: 11px;
+  margin: 18px 0 12px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #303934;
+}
+
+.custom-progress div {
+  height: 100%;
+  border-radius: inherit;
+  background: #62d697;
+  transition: width 0.25s ease;
+}
+
+.daily-calorie-card p {
+  color: #9ca8a2;
+  font-size: 13px;
+}
+
+.meal-sections {
+  display: grid;
+  gap: 14px;
+}
+
+.meal-card {
+  padding: 17px;
+  border: 1px solid #354039;
+  border-radius: 18px;
+  background: #1c221f;
+}
+
+.meal-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.meal-card-header > div {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.meal-icon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border-radius: 13px;
+  background: #2b3530;
+  font-size: 21px;
+}
+
+.meal-card-header h3 {
+  margin-bottom: 3px;
+  font-size: 16px;
+}
+
+.meal-card-header small {
+  color: #9ca8a2;
+}
+
+.small-primary-button {
+  min-height: 38px;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 10px;
+  background: #62d697;
+  color: #102018;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.meal-empty {
+  margin-top: 16px;
+  color: #7f8b85;
+  font-size: 13px;
+}
+
+.meal-items {
+  display: grid;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.meal-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding-top: 12px;
+  border-top: 1px solid #303a35;
+}
+
+.meal-item > div {
+  display: grid;
+  gap: 4px;
+}
+
+.meal-item strong {
+  font-size: 14px;
+}
+
+.meal-item span {
+  color: #9ca8a2;
+  font-size: 12px;
+}
+
+.icon-danger-button {
+  display: grid;
+  width: 35px;
+  height: 35px;
+  flex-shrink: 0;
+  place-items: center;
+  border: 1px solid #60363a;
+  border-radius: 10px;
+  background: #3a2426;
+  color: #ffb6ba;
+  cursor: pointer;
+}
+
+.quantity-input {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 10px;
+}
+
+.quantity-input span {
+  min-width: 55px;
+  color: #aeb8b3;
+  text-align: center;
+}
+
+.calorie-preview {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid #354039;
+  border-radius: 14px;
+  background: #202723;
+}
+
+.calorie-preview span {
+  color: #aeb8b3;
+  font-size: 14px;
+}
+
+.calorie-preview strong {
+  color: #62d697;
+}
+
+@media (max-width: 430px) {
+  .tabs button {
+    font-size: 12px;
+  }
+
+  .meal-card-header {
+    align-items: flex-start;
+  }
+
+  .small-primary-button {
+    padding: 7px 9px;
+  }
+}
+.meals-view {
+  display: grid;
+  gap: 18px;
+}
+
+.week-calendar {
+  padding: 14px;
+  border: 1px solid #354039;
+  border-radius: 18px;
+  background: #1c221f;
+}
+
+.week-calendar-header {
+  display: grid;
+  grid-template-columns: 40px 1fr 40px;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.week-calendar-header strong {
+  text-align: center;
+}
+
+.week-calendar-header button {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border: 1px solid #354039;
+  border-radius: 12px;
+  background: #252e29;
+  color: #ffffff;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.week-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+}
+
+.week-day {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+  padding: 10px 3px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  background: transparent;
+  color: #9ca8a2;
+  cursor: pointer;
+}
+
+.week-day span {
+  font-size: 11px;
+}
+
+.week-day strong {
+  font-size: 15px;
+}
+
+.week-day.active {
+  border-color: #62d697;
+  background: #62d697;
+  color: #102018;
+}
+
+@media (max-width: 390px) {
+  .week-calendar {
+    padding: 10px;
+  }
+
+  .week-days {
+    gap: 3px;
+  }
+
+  .week-day {
+    padding-inline: 1px;
+  }
+
+  .week-day span {
+    font-size: 9px;
+  }
+}

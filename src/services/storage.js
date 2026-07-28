@@ -1,4 +1,4 @@
-const STORAGE_KEY = "fitness-app-data";
+const STORAGE_KEY = "fitness-app";
 
 const initialData = {
   settings: {
@@ -19,7 +19,7 @@ export function getAppData() {
 
     if (!savedData) {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(initialData));
-      return { ...initialData };
+      return structuredClone(initialData);
     }
 
     const parsedData = JSON.parse(savedData);
@@ -27,11 +27,20 @@ export function getAppData() {
     return {
       ...initialData,
       ...parsedData,
+      settings: {
+        ...initialData.settings,
+        ...(parsedData.settings ?? {}),
+      },
       foods: parsedData.foods ?? [],
+      meals: parsedData.meals ?? [],
+      waterRecords: parsedData.waterRecords ?? [],
+      exercises: parsedData.exercises ?? [],
+      workouts: parsedData.workouts ?? [],
+      bodyRecords: parsedData.bodyRecords ?? [],
     };
   } catch (error) {
-    console.error("Erro ao carregar dados:", error);
-    return { ...initialData };
+    console.error("Erro ao carregar os dados:", error);
+    return structuredClone(initialData);
   }
 }
 
@@ -40,14 +49,13 @@ export function saveAppData(data) {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
     return true;
   } catch (error) {
-    console.error("Erro ao salvar dados:", error);
+    console.error("Erro ao salvar os dados:", error);
     return false;
   }
 }
 
 export function getFoods() {
-  const data = getAppData();
-  return data.foods;
+  return getAppData().foods;
 }
 
 export function saveFoods(foods) {
@@ -57,4 +65,21 @@ export function saveFoods(foods) {
     ...data,
     foods,
   });
+}
+
+export function getMeals() {
+  return getAppData().meals;
+}
+
+export function saveMeals(meals) {
+  const data = getAppData();
+
+  return saveAppData({
+    ...data,
+    meals,
+  });
+}
+
+export function getSettings() {
+  return getAppData().settings;
 }
