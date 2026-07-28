@@ -12,6 +12,7 @@ import {
   getSettings,
   saveFoods,
   saveMeals,
+  saveSettings,
 } from "../../services/storage";
 
 const emptyForm = {
@@ -37,26 +38,38 @@ function Alimentacao() {
 
   const [foods, setFoods] = useState([]);
   const [meals, setMeals] = useState([]);
+
   const [calorieGoal, setCalorieGoal] = useState(2200);
+  const [calorieGoalInput, setCalorieGoalInput] =
+    useState("2200");
 
   const [form, setForm] = useState(emptyForm);
   const [showFoodModal, setShowFoodModal] = useState(false);
   const [editingId, setEditingId] = useState(null);
 
-  const [selectedMealType, setSelectedMealType] = useState(null);
-  const [selectedDate, setSelectedDate] = useState(getLocalDateKey);
+  const [selectedMealType, setSelectedMealType] =
+    useState(null);
+
+  const [selectedDate, setSelectedDate] = useState(
+    getLocalDateKey,
+  );
 
   useEffect(() => {
     setFoods(getFoods());
     setMeals(getMeals());
 
     const settings = getSettings();
+    const savedCalorieGoal =
+      Number(settings.calorieGoal) || 2200;
 
-    setCalorieGoal(settings.calorieGoal ?? 2200);
+    setCalorieGoal(savedCalorieGoal);
+    setCalorieGoalInput(String(savedCalorieGoal));
   }, []);
 
   const selectedDateMeals = useMemo(() => {
-    return meals.filter((meal) => meal.date === selectedDate);
+    return meals.filter(
+      (meal) => meal.date === selectedDate,
+    );
   }, [meals, selectedDate]);
 
   const totalCalories = useMemo(() => {
@@ -70,7 +83,8 @@ function Alimentacao() {
       }
 
       const calories =
-        (food.calories / food.quantity) * meal.quantity;
+        (Number(food.calories) / Number(food.quantity)) *
+        Number(meal.quantity);
 
       return total + calories;
     }, 0);
@@ -202,7 +216,7 @@ function Alimentacao() {
     const newMeal = {
       id: `${Date.now()}-${Math.random()}`,
       foodId: mealData.foodId,
-      quantity: mealData.quantity,
+      quantity: Number(mealData.quantity),
       mealType: mealData.mealType,
       date: selectedDate,
       createdAt: new Date().toISOString(),
@@ -238,6 +252,34 @@ function Alimentacao() {
     }
 
     setMeals(updatedMeals);
+  }
+
+  function handleSaveCalorieGoal(event) {
+    event.preventDefault();
+
+    const newCalorieGoal = Number(calorieGoalInput);
+
+    if (!newCalorieGoal || newCalorieGoal <= 0) {
+      alert("Informe uma meta de calorias válida.");
+      return;
+    }
+
+    const currentSettings = getSettings();
+
+    const updatedSettings = {
+      ...currentSettings,
+      calorieGoal: newCalorieGoal,
+    };
+
+    if (!saveSettings(updatedSettings)) {
+      alert("Não foi possível salvar a meta.");
+      return;
+    }
+
+    setCalorieGoal(newCalorieGoal);
+    setCalorieGoalInput(String(newCalorieGoal));
+
+    alert("Meta de calorias atualizada!");
   }
 
   function openNewFoodModal() {
@@ -340,6 +382,43 @@ function Alimentacao() {
             onPreviousWeek={goToPreviousWeek}
             onNextWeek={goToNextWeek}
           />
+
+          <form
+            className="calorie-goal-form"
+            onSubmit={handleSaveCalorieGoal}
+          >
+            <div className="calorie-goal-info">
+              <label htmlFor="calorieGoal">
+                Meta diária de calorias
+              </label>
+
+              <span>
+                Meta atual: {calorieGoal} kcal
+              </span>
+            </div>
+
+            <div className="calorie-goal-actions">
+              <input
+                id="calorieGoal"
+                type="number"
+                min="1"
+                step="1"
+                inputMode="numeric"
+                value={calorieGoalInput}
+                onChange={(event) =>
+                  setCalorieGoalInput(event.target.value)
+                }
+                aria-label="Meta diária de calorias"
+              />
+
+              <button
+                type="submit"
+                className="primary-button"
+              >
+                Salvar
+              </button>
+            </div>
+          </form>
 
           <MealsTab
             foods={foods}

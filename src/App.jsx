@@ -1,4 +1,5 @@
 import { useState } from "react";
+
 import Home from "./pages/homes";
 import Alimentacao from "./pages/alimentacao/alimentacao";
 import Agua from "./pages/agua";
@@ -25,27 +26,42 @@ function App() {
       </main>
 
       <nav className="bottom-navigation">
-        <button onClick={() => setActivePage("inicio")}>
+        <button
+          type="button"
+          onClick={() => setActivePage("inicio")}
+        >
           <span>🏠</span>
           Início
         </button>
 
-        <button onClick={() => setActivePage("alimentacao")}>
+        <button
+          type="button"
+          onClick={() => setActivePage("alimentacao")}
+        >
           <span>🍽️</span>
           Alimentação
         </button>
 
-        <button onClick={() => setActivePage("agua")}>
+        <button
+          type="button"
+          onClick={() => setActivePage("agua")}
+        >
           <span>💧</span>
           Água
         </button>
 
-        <button onClick={() => setActivePage("treinos")}>
+        <button
+          type="button"
+          onClick={() => setActivePage("treinos")}
+        >
           <span>🏋️</span>
           Treinos
         </button>
 
-        <button onClick={() => setActivePage("evolucao")}>
+        <button
+          type="button"
+          onClick={() => setActivePage("evolucao")}
+        >
           <span>📈</span>
           Evolução
         </button>

@@ -83,3 +83,25 @@ export function saveMeals(meals) {
 export function getSettings() {
   return getAppData().settings;
 }
+
+/* NOVA FUNÇÃO */
+export function saveSettings(settings) {
+  const data = getAppData();
+
+  return saveAppData({
+    ...data,
+    settings,
+  });
+}
+export function getWaterRecords() {
+  return getAppData().waterRecords;
+}
+
+export function saveWaterRecords(waterRecords) {
+  const data = getAppData();
+
+  return saveAppData({
+    ...data,
+    waterRecords,
+  });
+}

@@ -734,3 +734,378 @@ button {
     font-size: 9px;
   }
 }
+.calorie-goal-form {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+
+  padding: 14px 16px;
+  margin-bottom: 16px;
+
+  background: #ffffff;
+  border: 1px solid #eceff3;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+}
+
+.calorie-goal-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.calorie-goal-info label {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.calorie-goal-info span {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.calorie-goal-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.calorie-goal-actions input {
+  width: 105px;
+  height: 40px;
+  padding: 0 12px;
+
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+  color: #1f2937;
+
+  background: #f8fafc;
+  border: 1px solid #dfe4ea;
+  border-radius: 10px;
+  outline: none;
+
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s,
+    background 0.2s;
+}
+
+.calorie-goal-actions input:focus {
+  background: #ffffff;
+  border-color: #7c5cff;
+  box-shadow: 0 0 0 3px rgba(124, 92, 255, 0.12);
+}
+
+.calorie-goal-actions .primary-button {
+  height: 40px;
+  padding: 0 16px;
+  border-radius: 10px;
+}
+
+@media (max-width: 600px) {
+  .calorie-goal-form {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .calorie-goal-actions {
+    width: 100%;
+  }
+
+  .calorie-goal-actions input {
+    flex: 1;
+    width: auto;
+  }
+
+  .calorie-goal-actions .primary-button {
+    flex-shrink: 0;
+  }
+}
+.water-view {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.water-goal-form {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+
+  padding: 14px 16px;
+
+  background: #ffffff;
+  border: 1px solid #eceff3;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+}
+
+.water-goal-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.water-goal-info label {
+  color: #1f2937;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.water-goal-info span {
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.water-goal-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.water-goal-actions input {
+  width: 110px;
+  height: 40px;
+  padding: 0 12px;
+
+  color: #1f2937;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+
+  background: #f8fafc;
+  border: 1px solid #dfe4ea;
+  border-radius: 10px;
+  outline: none;
+}
+
+.water-goal-actions input:focus {
+  background: #ffffff;
+  border-color: #7c5cff;
+  box-shadow: 0 0 0 3px rgba(124, 92, 255, 0.12);
+}
+
+.water-goal-actions input::-webkit-outer-spin-button,
+.water-goal-actions input::-webkit-inner-spin-button {
+  margin: 0;
+  appearance: none;
+}
+
+.water-goal-actions input[type="number"] {
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+
+.water-summary-card,
+.water-quick-add,
+.water-history {
+  padding: 18px;
+
+  background: #ffffff;
+  border: 1px solid #eceff3;
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+}
+
+.water-summary-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.water-summary-header > div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.water-summary-header span {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.water-summary-header strong {
+  color: #1f2937;
+  font-size: 22px;
+}
+
+.water-summary-header small {
+  padding: 6px 10px;
+
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 700;
+
+  background: #eff6ff;
+  border-radius: 999px;
+}
+
+.water-summary-card progress {
+  width: 100%;
+  height: 12px;
+  margin-top: 16px;
+
+  overflow: hidden;
+  border: none;
+  border-radius: 999px;
+}
+
+.water-summary-card progress::-webkit-progress-bar {
+  background: #e5e7eb;
+  border-radius: 999px;
+}
+
+.water-summary-card progress::-webkit-progress-value {
+  background: #3b82f6;
+  border-radius: 999px;
+}
+
+.water-summary-card progress::-moz-progress-bar {
+  background: #3b82f6;
+  border-radius: 999px;
+}
+
+.water-remaining-message,
+.water-success-message {
+  margin: 12px 0 0;
+  font-size: 13px;
+}
+
+.water-remaining-message {
+  color: #6b7280;
+}
+
+.water-success-message {
+  color: #15803d;
+  font-weight: 700;
+}
+
+.water-buttons-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.water-buttons-grid button {
+  min-height: 48px;
+
+  color: #2563eb;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+
+  cursor: pointer;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 12px;
+
+  transition:
+    transform 0.2s,
+    background 0.2s;
+}
+
+.water-buttons-grid button:hover {
+  background: #dbeafe;
+  transform: translateY(-1px);
+}
+
+.water-record-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.water-record-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  padding: 12px 14px;
+
+  background: #f8fafc;
+  border: 1px solid #edf0f4;
+  border-radius: 12px;
+}
+
+.water-record-card > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.water-record-card > div > span {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+
+  background: #dbeafe;
+  border-radius: 10px;
+}
+
+.water-record-card > div > div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.water-record-card strong {
+  color: #1f2937;
+  font-size: 14px;
+}
+
+.water-record-card small {
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.water-record-card > button {
+  padding: 7px 10px;
+
+  color: #dc2626;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+}
+
+.water-record-card > button:hover {
+  background: #fee2e2;
+}
+
+@media (max-width: 700px) {
+  .water-buttons-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .water-goal-form {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .water-goal-actions {
+    width: 100%;
+  }
+
+  .water-goal-actions input {
+    flex: 1;
+    width: auto;
+  }
+}
