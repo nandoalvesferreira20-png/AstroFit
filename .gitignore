@@ -22,6 +22,7 @@ pnpm-debug.log*
 # Cache
 .vite/
 .cache/
+.npm-cache/
 
 # Sistema Operacional
 .DS_Store

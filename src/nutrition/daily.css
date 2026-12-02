@@ -1,0 +1,101 @@
+
+.nutrition-app {--nav-space:calc(3.55rem + max(.3rem,env(safe-area-inset-bottom)));--builder-space:4rem;}
+.nutrition-app .top {gap:.75rem;}
+.nutrition-app button.row-link {
+  border:0;padding:.35rem .15rem;background:transparent;color:var(--text);
+  text-align:left;display:grid;align-content:center;gap:.1rem;min-width:0;overflow-wrap:anywhere;
+}
+.nutrition-app .row-link small {font-size:.8rem;color:var(--muted);font-weight:500;}
+.nutrition-app .row-link:hover {color:var(--green);}
+.daily-energy strong {font-size:clamp(1.75rem,6vw,2.55rem);line-height:1;letter-spacing:-.05em;}
+.daily-energy span,.daily-energy p {font-size:.85rem;}
+.daily-summary > * + * {margin-top:1rem;}
+.daily-macros {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.55rem;}
+.daily-macros > div {min-width:0;}
+.daily-macros .meter span {color:var(--muted);font-size:clamp(.69rem,3vw,.84rem);}
+.daily-macros .meter strong {font-variant-numeric:tabular-nums;}
+.water-quick {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.85rem;align-items:center;}
+.water-quick > * + * {margin-top:0;}
+.water-quick .row-link {width:100%;min-height:2.4rem;}
+.water-quick .row-link strong {font-size:.94rem;}
+.water-quick .row-link span {font-weight:400;}
+.meal-card,.compact-row,.shopping-row {
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.65rem;align-items:center;
+}
+.meal-card > * + * {margin-top:0;}
+.meal-card .row-link strong {line-height:1.25;}
+.compact-list > article+article,.builder-item+.builder-item,.shopping-row+.shopping-row {border-top:1px solid var(--line);}
+.nutrition-app .compact-list {padding-block:.3rem;}
+.compact-row,.shopping-row {padding:.4rem 0;margin:0;}
+.shopping-row {grid-template-columns:auto minmax(0,1fr);}
+.shopping-tabs > button {margin-inline-start:auto;}
+.shopping-row .shopping-check {width:2.75rem;justify-content:center;}
+.weekday-control {display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:.2rem;}
+.nutrition-app .weekday-control button {padding:.28rem .04rem;min-height:2.75rem;font-size:.82rem;}
+.nutrition-app .wide {grid-column:1/-1;}
+.quick-results {display:grid;gap:.15rem;max-height:13rem;overflow:auto;}
+.quick-results button {min-height:2.75rem;}
+.nutrition-app .quick-results button:hover {background:var(--soft);}
+.builder-page form.actions {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr));gap:.55rem;}
+.builder-item {display:grid;grid-template-columns:minmax(0,1fr) 4.5rem auto;gap:.5rem;align-items:center;padding:.65rem 0;}
+.builder-item strong {overflow-wrap:anywhere;}
+.builder-item input {width:100%;padding-inline:.45rem;}
+.builder-submit {display:flex;align-items:center;justify-content:space-between;gap:.75rem;background:var(--surface);}
+.builder-submit strong {white-space:nowrap;font-variant-numeric:tabular-nums;}
+.nutrition-app summary {min-height:2.75rem;align-content:center;}
+.settings-sections .panel .panel {padding:0;border:0;margin:0;}
+.settings-sections .panel .panel h2 {display:none;}
+.sheet {
+  background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:1rem;
+  width:min(40rem,calc(100% - 2rem));max-width:none;max-height:88dvh;padding:0;overflow:auto;overscroll-behavior:contain;
+}
+.sheet:has(.ingredients-table) {width:min(53rem,calc(100% - 2rem));}
+.sheet .ingredients-table {table-layout:fixed;}
+.sheet .ingredients-table :is(th,td) {white-space:normal;min-width:0;overflow-wrap:anywhere;}
+@media (min-width:960px) {
+  .sheet .ingredients-table th:first-child {width:21%;}
+  .sheet .ingredients-table th:nth-child(3) {width:18%;}
+}
+.sheet::backdrop {background:#07170fb0;}
+.sheet-body {padding:1rem 1.2rem;min-width:0;overflow-wrap:anywhere;gap:.9rem;}
+.sheet-body > header {flex-wrap:nowrap;align-items:start;}
+.sheet-body > header button {flex:0 0 2.75rem;min-height:2.75rem;padding:.25rem;font-size:1.25rem;line-height:1;}
+.sheet-body .notice {margin:0;}
+html:has(.nutrition-app dialog[open]) {overflow:hidden;}
+.more-links {display:grid;gap:.3rem;}
+.more-links button {display:flex;align-items:center;gap:.65rem;text-align:left;min-height:2.75rem;}
+.more-links button[aria-current="page"] {background:var(--soft);color:var(--green);}
+.toast-slot {position:fixed;z-index:5;right:1rem;bottom:1rem;max-width:min(32rem,calc(100% - 2rem));pointer-events:none;}
+.toast-slot .notice {pointer-events:auto;margin:0;padding:.55rem .65rem;flex-wrap:wrap;}
+.toast-slot .notice > span {flex:1 1 8rem;}
+.nutrition-app:has(dialog[open]) .toast-slot {display:none;}
+@media (max-width:959px) {
+  .sheet,.sheet:has(.ingredients-table) {margin:auto 0 0;width:100%;max-height:85dvh;border-radius:1rem 1rem 0 0;border-bottom:0;}
+  .sheet-body {padding:1rem 1rem max(1.25rem,env(safe-area-inset-bottom));}
+  .toast-slot {bottom:calc(var(--nav-space) + .65rem);}
+  .toast-slot.above-builder {bottom:calc(var(--nav-space) + var(--builder-space) + .65rem);}
+  .builder-page {padding-bottom:var(--builder-space);}
+  .builder-submit {
+    position:fixed;z-index:2;bottom:var(--nav-space);left:0;right:0;min-height:var(--builder-space);
+    border-top:1px solid var(--line);padding:.5rem 1rem;
+  }
+  html:has(.builder-page) {scroll-padding-bottom:calc(9rem + env(safe-area-inset-bottom));}
+}
+@media (max-width:639px) {
+  .nutrition-app input,.nutrition-app select {font-size:16px;}
+  .nutrition-app .meal-card {padding:.65rem .8rem;}
+  .builder-item {grid-template-columns:minmax(0,1fr) 4.1rem auto;}
+  .nutrition-app .builder-item > button {font-size:.78rem;padding-inline:.38rem;}
+}
+@media (max-width:959px) {
+  .sheet .ingredients-table,.sheet .ingredients-table tbody,.comparison-table,.comparison-table tbody {display:block;}
+  .sheet .ingredients-table thead,.comparison-table thead {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+  .sheet .ingredients-table tr,.comparison-table tr {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:.55rem 0;border-bottom:1px solid var(--line);}
+  .sheet .ingredients-table td,.nutrition-app .comparison-table td {min-width:0;border:0;padding:.15rem .25rem;white-space:normal;}
+  .sheet .ingredients-table td:first-child {grid-column:span 3;font-weight:650;}
+  .sheet .ingredients-table td:nth-child(3) {grid-column:1/-1;color:var(--muted);}
+  .nutrition-app .comparison-table tbody th {grid-column:1/-1;border:0;padding:.15rem .25rem;white-space:normal;}
+  .sheet .ingredients-table td[data-label]::before,.comparison-table td[data-label]::before {content:attr(data-label);display:block;color:var(--muted);font-size:.69rem;}
+}
+@media print {.toast-slot {display:none;}}
+

@@ -1,0 +1,66 @@
+
+.shopping-tabs {align-items: center;}
+.shopping-page .shopping-check {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 2.75rem;
+  cursor: pointer;
+  text-align: left;
+}
+.shopping-page .shopping-check input {
+  appearance: auto;
+  flex: 0 0 1.4rem;
+  width: 1.4rem;
+  height: 1.4rem;
+  min-height: 0;
+  padding: 0;
+  margin: 0;
+  accent-color: var(--green);
+}
+.shopping-page .shopping-days {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem 1rem;
+  margin: 0;
+  padding: .35rem .8rem;
+  border: 1px solid var(--line);
+  border-radius: .6rem;
+}
+.shopping-page summary {min-height: 2rem;}
+.meal-selection {max-height: 26rem; overflow: auto; padding: 0 .3rem .25rem;}
+.meal-selection .split {gap: .5rem 1rem; align-items: end;}
+.meal-selection label:last-child {width: 4.75rem;}
+.shopping-budget {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(min(100%,8.5rem),1fr));
+  gap: .55rem;
+}
+.shopping-budget > div {background: var(--bg); border-radius: .55rem; padding: .65rem .75rem; color: var(--muted);}
+.shopping-budget strong {display: block; color: var(--text); font-size: 1.05rem;}
+.shopping-category {padding: .8rem; border: 1px solid var(--line); border-radius: .65rem;}
+.shopping-share {display: grid; gap: .7rem;}
+.shopping-share a {
+  border: 1px solid var(--line);
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.65rem;
+  border-radius: .55rem;
+  color: var(--green);
+  padding: .48rem .72rem;
+  text-decoration: none;
+  font-weight: 600;
+}
+.shopping-share a:hover {background: var(--soft); border-color: var(--green);}
+.shopping-share pre {white-space: pre-wrap; overflow-wrap: anywhere; font: inherit;}
+.shopping-print {display: none;}
+@media print {
+  body:has(.shopping-print) :is(.sidebar,.mobile-nav,.top,.notice,.shopping-tabs) {display:none;}
+  body:has(.shopping-print) .nutrition-app {display: block; background: #fff; color: #000;}
+  body:has(.shopping-print) .workspace {padding: 0;}
+  body:has(.shopping-print) .shopping-page * {display: none !important;}
+  body:has(.shopping-print) .shopping-page :has(.shopping-print), body:has(.shopping-print) .shopping-page .shopping-print {
+    display: block !important; border: 0; padding: 0; margin: 0; background: #fff; color: #000;
+  }
+}
+

@@ -1,0 +1,36 @@
+﻿alimento_id;nome;quantidade;unidade;kcal;carboidratos_g;proteinas_g;gorduras_g;referencia_quantidade;referencia_unidade
+A001;Pão de forma integral;100;g;272.0;50.0;9.6;3.6;25;g
+A002;Ovo (peso sem casca);100;g;134.0;0.6;13.0;9.0;50;g
+A003;Clara de ovo;100;g;59.0909;1.0606;13.3333;0.1515;66;g
+A004;Queijo;100;g;97.7778;3.3333;11.1111;4.2222;45;g
+A005;Tomate;100;g;18.0;3.2;1.2;0.2;50;g
+A006;Azeite de oliva;100;g;900.0;0.0;0.0;100.0;8;g
+A007;Leite desnatado;100;mL;34.0;4.9333;3.3333;0.0667;150;mL
+A008;Achocolatado em pó;100;g;390.0;85.0;5.0;3.0;10;g
+A009;Mamão papaia;100;g;44.4;10.4;0.48;0.08;250;g
+A010;Frango desfiado ao molho de tomate;100;g;119.0;3.95;17.1;3.9;200;g
+A011;Arroz integral temperado;100;g;132.6667;26.8;2.6;1.6667;150;g
+A012;Feijão carioca temperado;100;g;86.9231;14.7692;4.7692;1.0;130;g
+A013;Salada colorida (alface, tomate, cenoura ralada);100;g;21.5385;3.6923;1.2308;0.2308;130;g
+A014;Brócolis cozido;100;g;30.0;4.4444;2.1111;0.5556;90;g
+A015;Whey protein;100;g;406.6667;10.0;80.0;5.0;30;g
+A016;Maçã;100;g;62.0;15.2;0.3;0.0;200;g
+A017;Aveia em flocos;100;g;397.5;66.5;14.0;8.5;40;g
+A018;Almôndegas de patinho ao molho sugo;100;g;144.1048;6.1135;17.1179;5.7205;229;g
+A019;Cenoura cozida;100;g;32.0;6.8;0.8;0.2;50;g
+A020;Vagem cozida;100;g;27.5;5.25;1.0;0.25;40;g
+A021;Laranja;100;g;40.5882;8.8824;1.0;0.1176;170;g
+A022;Iogurte natural desnatado;100;g;41.2;5.8;3.8;0.32;250;g
+A023;Morango;100;g;33.6842;6.7895;0.8947;0.3158;190;g
+A024;Ovo cozido;100;g;141.0;0.6;13.3;9.5;100;g
+A025;Carne moída com cenoura e tomate;100;g;134.2105;3.7895;18.0;5.2632;190;g
+A026;Salada de repolho, tomate e cenoura;100;g;23.3333;4.3333;1.0667;0.1333;150;g
+A027;Couve-flor cozida no vapor;100;g;22.5;3.0;1.875;0.25;80;g
+A028;Lombo suíno ao molho de mostarda e cebola;100;g;172.5714;2.6857;18.6857;9.6571;175;g
+A029;Batata-doce cozida com azeite e alecrim;100;g;88.75;18.125;0.625;1.625;80;g
+A030;Brócolis cozido no vapor;100;g;30.0;4.375;2.125;0.5;80;g
+A031;Salada de alface, tomate e cebola;100;g;18.3333;3.0;1.25;0.1667;120;g
+A032;Requeijão light;100;g;140.0;3.6667;12.6667;8.0;30;g
+A033;Strogonoff leve de frango;100;g;110.3604;3.6937;15.991;3.5135;222;g
+A034;Lentilha refogada com cenoura;100;g;105.0;17.5;6.3333;1.0;60;g
+A035;Carne de panela desfiada com cenoura;100;g;128.5;3.8;17.15;5.0;200;g

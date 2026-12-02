@@ -1,9 +1,11 @@
+import { defaults } from "./nutrition.js";
+
 const STORAGE_KEY = "fitness-app";
 
 const initialData = {
   settings: {
-    calorieGoal: 2200,
-    waterGoal: 2500,
+    calorieGoal: defaults.calorieGoal,
+    waterGoal: defaults.waterGoal,
   },
   foods: [],
   meals: [],

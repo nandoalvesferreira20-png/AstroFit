@@ -1,0 +1,2219 @@
+{
+  "id": "cardapio-do-mo-original",
+  "name": "Cardápio semanal original",
+  "source": "Cardapio do mo.docx",
+  "foods": [
+    {
+      "id": "pao-de-forma-integral",
+      "name": "Pão de forma integral",
+      "category": "Cereais e carboidratos",
+      "quantity": 25,
+      "unit": "g",
+      "measure": "1 fatia",
+      "calories": 68,
+      "carbs": 12.5,
+      "protein": 2.4,
+      "fat": 0.9,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 25,
+          "unit": "g",
+          "measure": "1 fatia",
+          "calories": 68,
+          "carbs": 12.5,
+          "protein": 2.4,
+          "fat": 0.9
+        }
+      ]
+    },
+    {
+      "id": "ovo-peso-sem-casca",
+      "name": "Ovo (peso sem casca)",
+      "category": "Carnes e proteínas",
+      "quantity": 50,
+      "unit": "g",
+      "measure": "1 unidade",
+      "calories": 67,
+      "carbs": 0.3,
+      "protein": 6.5,
+      "fat": 4.5,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 50,
+          "unit": "g",
+          "measure": "1 unidade",
+          "calories": 67,
+          "carbs": 0.3,
+          "protein": 6.5,
+          "fat": 4.5
+        }
+      ]
+    },
+    {
+      "id": "clara-de-ovo",
+      "name": "Clara de ovo",
+      "category": "Carnes e proteínas",
+      "quantity": 66,
+      "unit": "g",
+      "measure": "2 unidades",
+      "calories": 39,
+      "carbs": 0.7,
+      "protein": 8.8,
+      "fat": 0.1,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 66,
+          "unit": "g",
+          "measure": "2 unidades",
+          "calories": 39,
+          "carbs": 0.7,
+          "protein": 8.8,
+          "fat": 0.1
+        }
+      ]
+    },
+    {
+      "id": "queijo",
+      "name": "Queijo",
+      "category": "Laticínios",
+      "quantity": 45,
+      "unit": "g",
+      "measure": "3 fatias finas",
+      "calories": 44,
+      "carbs": 1.5,
+      "protein": 5,
+      "fat": 1.9,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 45,
+          "unit": "g",
+          "measure": "3 fatias finas",
+          "calories": 44,
+          "carbs": 1.5,
+          "protein": 5,
+          "fat": 1.9
+        },
+        {
+          "quantity": 30,
+          "unit": "g",
+          "measure": "1 fatia",
+          "calories": 29,
+          "carbs": 1,
+          "protein": 3.3,
+          "fat": 1.3
+        }
+      ]
+    },
+    {
+      "id": "tomate",
+      "name": "Tomate",
+      "category": "Verduras e legumes",
+      "quantity": 50,
+      "unit": "g",
+      "measure": "2 fatias médias",
+      "calories": 9,
+      "carbs": 1.6,
+      "protein": 0.6,
+      "fat": 0.1,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 50,
+          "unit": "g",
+          "measure": "2 fatias médias",
+          "calories": 9,
+          "carbs": 1.6,
+          "protein": 0.6,
+          "fat": 0.1
+        },
+        {
+          "quantity": 50,
+          "unit": "g",
+          "measure": "2 fatias medias",
+          "calories": 9,
+          "carbs": 1.6,
+          "protein": 0.6,
+          "fat": 0.1
+        }
+      ]
+    },
+    {
+      "id": "azeite-untar-a-frigideira",
+      "name": "Azeite (untar a frigideira)",
+      "category": "Gorduras e óleos",
+      "quantity": 3,
+      "unit": "g",
+      "measure": "½ colher de cha",
+      "calories": 27,
+      "carbs": 0,
+      "protein": 0,
+      "fat": 3,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 3,
+          "unit": "g",
+          "measure": "½ colher de cha",
+          "calories": 27,
+          "carbs": 0,
+          "protein": 0,
+          "fat": 3
+        }
+      ]
+    },
+    {
+      "id": "leite-desnatado",
+      "name": "Leite desnatado",
+      "category": "Laticínios",
+      "quantity": 150,
+      "unit": "ml",
+      "measure": "¾ de copo americano",
+      "calories": 51,
+      "carbs": 7.4,
+      "protein": 5,
+      "fat": 0.1,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 150,
+          "unit": "ml",
+          "measure": "¾ de copo americano",
+          "calories": 51,
+          "carbs": 7.4,
+          "protein": 5,
+          "fat": 0.1
+        },
+        {
+          "quantity": 100,
+          "unit": "ml",
+          "measure": "½ copo americano",
+          "calories": 34,
+          "carbs": 4.9,
+          "protein": 3.3,
+          "fat": 0.1
+        },
+        {
+          "quantity": 50,
+          "unit": "ml",
+          "measure": "¼ de copo americano",
+          "calories": 17,
+          "carbs": 2.5,
+          "protein": 1.7,
+          "fat": 0.1
+        }
+      ]
+    },
+    {
+      "id": "achocolatado-em-po",
+      "name": "Achocolatado em pó",
+      "category": "Outros",
+      "quantity": 10,
+      "unit": "g",
+      "measure": "1 colher de sopa rasa",
+      "calories": 39,
+      "carbs": 8.5,
+      "protein": 0.5,
+      "fat": 0.3,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 10,
+          "unit": "g",
+          "measure": "1 colher de sopa rasa",
+          "calories": 39,
+          "carbs": 8.5,
+          "protein": 0.5,
+          "fat": 0.3
+        }
+      ]
+    },
+    {
+      "id": "mamao-papaia",
+      "name": "Mamão papaia",
+      "category": "Frutas",
+      "quantity": 250,
+      "unit": "g",
+      "measure": "1 unidade pequena",
+      "calories": 111,
+      "carbs": 26,
+      "protein": 1.2,
+      "fat": 0.2,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 250,
+          "unit": "g",
+          "measure": "1 unidade pequena",
+          "calories": 111,
+          "carbs": 26,
+          "protein": 1.2,
+          "fat": 0.2
+        },
+        {
+          "quantity": 220,
+          "unit": "g",
+          "measure": "1 unidade",
+          "calories": 98,
+          "carbs": 22.9,
+          "protein": 1.1,
+          "fat": 0.2
+        }
+      ]
+    },
+    {
+      "id": "frango-desfiado-ao-molho-de-tomate",
+      "name": "Frango desfiado ao molho de tomate",
+      "category": "Preparações completas",
+      "quantity": 200,
+      "unit": "g",
+      "measure": "Aprox. 1 xicara",
+      "calories": 238,
+      "carbs": 7.9,
+      "protein": 34.2,
+      "fat": 7.8,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 200,
+          "unit": "g",
+          "measure": "Aprox. 1 xicara",
+          "calories": 238,
+          "carbs": 7.9,
+          "protein": 34.2,
+          "fat": 7.8
+        }
+      ]
+    },
+    {
+      "id": "arroz-integral-temperado",
+      "name": "Arroz integral temperado",
+      "category": "Cereais e carboidratos",
+      "quantity": 130,
+      "unit": "g",
+      "measure": "5 colheres de sopa",
+      "calories": 172,
+      "carbs": 34.9,
+      "protein": 3.4,
+      "fat": 2.1,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 130,
+          "unit": "g",
+          "measure": "5 colheres de sopa",
+          "calories": 172,
+          "carbs": 34.9,
+          "protein": 3.4,
+          "fat": 2.1
+        },
+        {
+          "quantity": 90,
+          "unit": "g",
+          "measure": "4 colheres de sopa cheias",
+          "calories": 119,
+          "carbs": 24.1,
+          "protein": 2.3,
+          "fat": 1.5
+        },
+        {
+          "quantity": 150,
+          "unit": "g",
+          "measure": "6 colheres de sopa cheias",
+          "calories": 199,
+          "carbs": 40.2,
+          "protein": 3.9,
+          "fat": 2.5
+        },
+        {
+          "quantity": 140,
+          "unit": "g",
+          "measure": "5 colheres de sopa cheias",
+          "calories": 185,
+          "carbs": 37.5,
+          "protein": 3.6,
+          "fat": 2.3
+        },
+        {
+          "quantity": 120,
+          "unit": "g",
+          "measure": "5 colheres de sopa",
+          "calories": 159,
+          "carbs": 32.2,
+          "protein": 3.1,
+          "fat": 2
+        }
+      ]
+    },
+    {
+      "id": "feijao-carioca-temperado",
+      "name": "Feijão carioca temperado",
+      "category": "Leguminosas",
+      "quantity": 100,
+      "unit": "g",
+      "measure": "1 concha",
+      "calories": 87,
+      "carbs": 14.8,
+      "protein": 4.8,
+      "fat": 1,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 100,
+          "unit": "g",
+          "measure": "1 concha",
+          "calories": 87,
+          "carbs": 14.8,
+          "protein": 4.8,
+          "fat": 1
+        },
+        {
+          "quantity": 130,
+          "unit": "g",
+          "measure": "1 concha media",
+          "calories": 113,
+          "carbs": 19.2,
+          "protein": 6.2,
+          "fat": 1.3
+        },
+        {
+          "quantity": 60,
+          "unit": "g",
+          "measure": "½ concha",
+          "calories": 52,
+          "carbs": 8.9,
+          "protein": 2.9,
+          "fat": 0.6
+        }
+      ]
+    },
+    {
+      "id": "salada-colorida-alface-tomate-cenoura-ralada",
+      "name": "Salada colorida (alface, tomate, cenoura ralada)",
+      "category": "Verduras e legumes",
+      "quantity": 130,
+      "unit": "g",
+      "measure": "Livre",
+      "calories": 28,
+      "carbs": 4.8,
+      "protein": 1.6,
+      "fat": 0.3,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 130,
+          "unit": "g",
+          "measure": "Livre",
+          "calories": 28,
+          "carbs": 4.8,
+          "protein": 1.6,
+          "fat": 0.3
+        }
+      ]
+    },
+    {
+      "id": "brocolis-cozido",
+      "name": "Brócolis cozido",
+      "category": "Verduras e legumes",
+      "quantity": 90,
+      "unit": "g",
+      "measure": "1 xicara de cha",
+      "calories": 27,
+      "carbs": 4,
+      "protein": 1.9,
+      "fat": 0.5,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 90,
+          "unit": "g",
+          "measure": "1 xicara de cha",
+          "calories": 27,
+          "carbs": 4,
+          "protein": 1.9,
+          "fat": 0.5
+        }
+      ]
+    },
+    {
+      "id": "azeite-de-oliva-finalizar-apos-reaquecer",
+      "name": "Azeite de oliva (finalizar após reaquecer)",
+      "category": "Gorduras e óleos",
+      "quantity": 8,
+      "unit": "g",
+      "measure": "2 colheres de sopa",
+      "calories": 72,
+      "carbs": 0,
+      "protein": 0,
+      "fat": 8,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 8,
+          "unit": "g",
+          "measure": "2 colheres de sopa",
+          "calories": 72,
+          "carbs": 0,
+          "protein": 0,
+          "fat": 8
+        },
+        {
+          "quantity": 6,
+          "unit": "g",
+          "measure": "1 colher de cha",
+          "calories": 54,
+          "carbs": 0,
+          "protein": 0,
+          "fat": 6
+        },
+        {
+          "quantity": 3,
+          "unit": "g",
+          "measure": "½ colher de cha",
+          "calories": 27,
+          "carbs": 0,
+          "protein": 0,
+          "fat": 3
+        },
+        {
+          "quantity": 8,
+          "unit": "g",
+          "measure": "2 colheres de cha rasas",
+          "calories": 72,
+          "carbs": 0,
+          "protein": 0,
+          "fat": 8
+        },
+        {
+          "quantity": 5,
+          "unit": "g",
+          "measure": "1 colher de cha rasa",
+          "calories": 45,
+          "carbs": 0,
+          "protein": 0,
+          "fat": 5
+        }
+      ]
+    },
+    {
+      "id": "whey-protein",
+      "name": "Whey protein",
+      "category": "Suplementos",
+      "quantity": 30,
+      "unit": "g",
+      "measure": "1 scoop",
+      "calories": 122,
+      "carbs": 3,
+      "protein": 24,
+      "fat": 1.5,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 30,
+          "unit": "g",
+          "measure": "1 scoop",
+          "calories": 122,
+          "carbs": 3,
+          "protein": 24,
+          "fat": 1.5
+        }
+      ]
+    },
+    {
+      "id": "maca",
+      "name": "Maçã",
+      "category": "Frutas",
+      "quantity": 160,
+      "unit": "g",
+      "measure": "1 unidade",
+      "calories": 99,
+      "carbs": 24.3,
+      "protein": 0.5,
+      "fat": 0,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 160,
+          "unit": "g",
+          "measure": "1 unidade",
+          "calories": 99,
+          "carbs": 24.3,
+          "protein": 0.5,
+          "fat": 0
+        },
+        {
+          "quantity": 200,
+          "unit": "g",
+          "measure": "1 unidade",
+          "calories": 124,
+          "carbs": 30.4,
+          "protein": 0.6,
+          "fat": 0
+        }
+      ]
+    },
+    {
+      "id": "aveia-em-flocos",
+      "name": "Aveia em flocos",
+      "category": "Cereais e carboidratos",
+      "quantity": 20,
+      "unit": "g",
+      "measure": "2 colheres de sopa cheias",
+      "calories": 80,
+      "carbs": 13.3,
+      "protein": 2.8,
+      "fat": 1.7,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 20,
+          "unit": "g",
+          "measure": "2 colheres de sopa cheias",
+          "calories": 80,
+          "carbs": 13.3,
+          "protein": 2.8,
+          "fat": 1.7
+        },
+        {
+          "quantity": 40,
+          "unit": "g",
+          "measure": "4 colheres de sopa cheias",
+          "calories": 159,
+          "carbs": 26.6,
+          "protein": 5.6,
+          "fat": 3.4
+        },
+        {
+          "quantity": 35,
+          "unit": "g",
+          "measure": "3 ½ colheres de sopa",
+          "calories": 139,
+          "carbs": 23.3,
+          "protein": 4.9,
+          "fat": 3
+        }
+      ]
+    },
+    {
+      "id": "almondegas-de-patinho-ao-molho-sugo",
+      "name": "Almôndegas de patinho ao molho sugo",
+      "category": "Preparações completas",
+      "quantity": 229,
+      "unit": "g",
+      "measure": "4 unidades",
+      "calories": 330,
+      "carbs": 14,
+      "protein": 39.2,
+      "fat": 13.1,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 229,
+          "unit": "g",
+          "measure": "4 unidades",
+          "calories": 330,
+          "carbs": 14,
+          "protein": 39.2,
+          "fat": 13.1
+        }
+      ]
+    },
+    {
+      "id": "cenoura-cozida",
+      "name": "Cenoura cozida",
+      "category": "Verduras e legumes",
+      "quantity": 40,
+      "unit": "g",
+      "measure": "2 colheres de sopa",
+      "calories": 13,
+      "carbs": 2.7,
+      "protein": 0.3,
+      "fat": 0.1,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 40,
+          "unit": "g",
+          "measure": "2 colheres de sopa",
+          "calories": 13,
+          "carbs": 2.7,
+          "protein": 0.3,
+          "fat": 0.1
+        },
+        {
+          "quantity": 50,
+          "unit": "g",
+          "measure": "2 colheres de sopa",
+          "calories": 16,
+          "carbs": 3.4,
+          "protein": 0.4,
+          "fat": 0.1
+        }
+      ]
+    },
+    {
+      "id": "vagem-cozida",
+      "name": "Vagem cozida",
+      "category": "Verduras e legumes",
+      "quantity": 40,
+      "unit": "g",
+      "measure": "2 colheres de sopa",
+      "calories": 11,
+      "carbs": 2.1,
+      "protein": 0.4,
+      "fat": 0.1,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 40,
+          "unit": "g",
+          "measure": "2 colheres de sopa",
+          "calories": 11,
+          "carbs": 2.1,
+          "protein": 0.4,
+          "fat": 0.1
+        }
+      ]
+    },
+    {
+      "id": "laranja",
+      "name": "Laranja",
+      "category": "Frutas",
+      "quantity": 80,
+      "unit": "g",
+      "measure": "½ unidade",
+      "calories": 32,
+      "carbs": 7.1,
+      "protein": 0.8,
+      "fat": 0.1,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 80,
+          "unit": "g",
+          "measure": "½ unidade",
+          "calories": 32,
+          "carbs": 7.1,
+          "protein": 0.8,
+          "fat": 0.1
+        },
+        {
+          "quantity": 170,
+          "unit": "g",
+          "measure": "1 unidade",
+          "calories": 69,
+          "carbs": 15.1,
+          "protein": 1.7,
+          "fat": 0.2
+        }
+      ]
+    },
+    {
+      "id": "iogurte-natural-desnatado",
+      "name": "Iogurte natural desnatado",
+      "category": "Laticínios",
+      "quantity": 250,
+      "unit": "g",
+      "measure": "1 copo",
+      "calories": 103,
+      "carbs": 14.5,
+      "protein": 9.5,
+      "fat": 0.8,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 250,
+          "unit": "g",
+          "measure": "1 copo",
+          "calories": 103,
+          "carbs": 14.5,
+          "protein": 9.5,
+          "fat": 0.8
+        },
+        {
+          "quantity": 210,
+          "unit": "g",
+          "measure": "1 copo",
+          "calories": 86,
+          "carbs": 12.2,
+          "protein": 8,
+          "fat": 0.6
+        },
+        {
+          "quantity": 100,
+          "unit": "g",
+          "measure": "½ copo",
+          "calories": 41,
+          "carbs": 5.8,
+          "protein": 3.8,
+          "fat": 0.3
+        }
+      ]
+    },
+    {
+      "id": "morango",
+      "name": "Morango",
+      "category": "Frutas",
+      "quantity": 190,
+      "unit": "g",
+      "measure": "10 unidades",
+      "calories": 64,
+      "carbs": 12.9,
+      "protein": 1.7,
+      "fat": 0.6,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 190,
+          "unit": "g",
+          "measure": "10 unidades",
+          "calories": 64,
+          "carbs": 12.9,
+          "protein": 1.7,
+          "fat": 0.6
+        },
+        {
+          "quantity": 130,
+          "unit": "g",
+          "measure": "7 unidades",
+          "calories": 44,
+          "carbs": 8.8,
+          "protein": 1.2,
+          "fat": 0.4
+        },
+        {
+          "quantity": 140,
+          "unit": "g",
+          "measure": "7 unidades",
+          "calories": 47,
+          "carbs": 9.5,
+          "protein": 1.3,
+          "fat": 0.4
+        }
+      ]
+    },
+    {
+      "id": "ovo-cozido",
+      "name": "Ovo cozido",
+      "category": "Carnes e proteínas",
+      "quantity": 100,
+      "unit": "g",
+      "measure": "2 unidades",
+      "calories": 141,
+      "carbs": 0.6,
+      "protein": 13.3,
+      "fat": 9.5,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 100,
+          "unit": "g",
+          "measure": "2 unidades",
+          "calories": 141,
+          "carbs": 0.6,
+          "protein": 13.3,
+          "fat": 9.5
+        }
+      ]
+    },
+    {
+      "id": "carne-moida-com-cenoura-e-tomate",
+      "name": "Carne moída com cenoura e tomate",
+      "category": "Preparações completas",
+      "quantity": 190,
+      "unit": "g",
+      "measure": "1 xicara",
+      "calories": 255,
+      "carbs": 7.2,
+      "protein": 34.2,
+      "fat": 10,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 190,
+          "unit": "g",
+          "measure": "1 xicara",
+          "calories": 255,
+          "carbs": 7.2,
+          "protein": 34.2,
+          "fat": 10
+        }
+      ]
+    },
+    {
+      "id": "salada-de-repolho-tomate-e-cenoura",
+      "name": "Salada de repolho, tomate e cenoura",
+      "category": "Verduras e legumes",
+      "quantity": 150,
+      "unit": "g",
+      "measure": "Livre",
+      "calories": 35,
+      "carbs": 6.5,
+      "protein": 1.6,
+      "fat": 0.2,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 150,
+          "unit": "g",
+          "measure": "Livre",
+          "calories": 35,
+          "carbs": 6.5,
+          "protein": 1.6,
+          "fat": 0.2
+        }
+      ]
+    },
+    {
+      "id": "couve-flor-cozida-no-vapor",
+      "name": "Couve-flor cozida no vapor",
+      "category": "Verduras e legumes",
+      "quantity": 80,
+      "unit": "g",
+      "measure": "1 xicara de cha",
+      "calories": 18,
+      "carbs": 2.4,
+      "protein": 1.5,
+      "fat": 0.2,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 80,
+          "unit": "g",
+          "measure": "1 xicara de cha",
+          "calories": 18,
+          "carbs": 2.4,
+          "protein": 1.5,
+          "fat": 0.2
+        }
+      ]
+    },
+    {
+      "id": "lombo-suino-ao-molho-de-mostarda-e-cebola",
+      "name": "Lombo suíno ao molho de mostarda e cebola",
+      "category": "Preparações completas",
+      "quantity": 175,
+      "unit": "g",
+      "measure": "",
+      "calories": 302,
+      "carbs": 4.7,
+      "protein": 32.7,
+      "fat": 16.9,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 175,
+          "unit": "g",
+          "measure": "",
+          "calories": 302,
+          "carbs": 4.7,
+          "protein": 32.7,
+          "fat": 16.9
+        }
+      ]
+    },
+    {
+      "id": "batata-doce-cozida-com-azeite-e-alecrim",
+      "name": "Batata-doce cozida com azeite e alecrim",
+      "category": "Cereais e carboidratos",
+      "quantity": 80,
+      "unit": "g",
+      "measure": "½ unidade",
+      "calories": 71,
+      "carbs": 14.5,
+      "protein": 0.5,
+      "fat": 1.3,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 80,
+          "unit": "g",
+          "measure": "½ unidade",
+          "calories": 71,
+          "carbs": 14.5,
+          "protein": 0.5,
+          "fat": 1.3
+        }
+      ]
+    },
+    {
+      "id": "brocolis-cozido-no-vapor",
+      "name": "Brócolis cozido no vapor",
+      "category": "Verduras e legumes",
+      "quantity": 80,
+      "unit": "g",
+      "measure": "1 xicara de cha",
+      "calories": 24,
+      "carbs": 3.5,
+      "protein": 1.7,
+      "fat": 0.4,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 80,
+          "unit": "g",
+          "measure": "1 xicara de cha",
+          "calories": 24,
+          "carbs": 3.5,
+          "protein": 1.7,
+          "fat": 0.4
+        }
+      ]
+    },
+    {
+      "id": "salada-de-alface-tomate-e-cebola",
+      "name": "Salada de alface, tomate e cebola",
+      "category": "Verduras e legumes",
+      "quantity": 120,
+      "unit": "g",
+      "measure": "Livre",
+      "calories": 22,
+      "carbs": 3.6,
+      "protein": 1.5,
+      "fat": 0.2,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 120,
+          "unit": "g",
+          "measure": "Livre",
+          "calories": 22,
+          "carbs": 3.6,
+          "protein": 1.5,
+          "fat": 0.2
+        }
+      ]
+    },
+    {
+      "id": "requeijao-light",
+      "name": "Requeijão light",
+      "category": "Laticínios",
+      "quantity": 30,
+      "unit": "g",
+      "measure": "1 colher de sopa cheia",
+      "calories": 42,
+      "carbs": 1.1,
+      "protein": 3.8,
+      "fat": 2.4,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 30,
+          "unit": "g",
+          "measure": "1 colher de sopa cheia",
+          "calories": 42,
+          "carbs": 1.1,
+          "protein": 3.8,
+          "fat": 2.4
+        }
+      ]
+    },
+    {
+      "id": "strogonoff-leve-de-frango",
+      "name": "Strogonoff leve de frango",
+      "category": "Preparações completas",
+      "quantity": 222,
+      "unit": "g",
+      "measure": "",
+      "calories": 245,
+      "carbs": 8.2,
+      "protein": 35.5,
+      "fat": 7.8,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 222,
+          "unit": "g",
+          "measure": "",
+          "calories": 245,
+          "carbs": 8.2,
+          "protein": 35.5,
+          "fat": 7.8
+        }
+      ]
+    },
+    {
+      "id": "lentilha-refogada-com-cenoura",
+      "name": "Lentilha refogada com cenoura",
+      "category": "Leguminosas",
+      "quantity": 60,
+      "unit": "g",
+      "measure": "4 colheres de sopa",
+      "calories": 63,
+      "carbs": 10.5,
+      "protein": 3.8,
+      "fat": 0.6,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 60,
+          "unit": "g",
+          "measure": "4 colheres de sopa",
+          "calories": 63,
+          "carbs": 10.5,
+          "protein": 3.8,
+          "fat": 0.6
+        }
+      ]
+    },
+    {
+      "id": "carne-de-panela-desfiada-com-cenoura",
+      "name": "Carne de panela desfiada com cenoura",
+      "category": "Preparações completas",
+      "quantity": 200,
+      "unit": "g",
+      "measure": "1 xicara",
+      "calories": 257,
+      "carbs": 7.6,
+      "protein": 34.3,
+      "fat": 10,
+      "source": "Cardapio do mo.docx",
+      "portions": [
+        {
+          "quantity": 200,
+          "unit": "g",
+          "measure": "1 xicara",
+          "calories": 257,
+          "carbs": 7.6,
+          "protein": 34.3,
+          "fat": 10
+        }
+      ]
+    }
+  ],
+  "meals": [
+    {
+      "id": "original-0-0",
+      "day": 0,
+      "type": "Café da manhã",
+      "name": "Omelete recheada com queijo e tomate, pão integral e mamão",
+      "items": [
+        {
+          "foodId": "pao-de-forma-integral",
+          "name": "Pão de forma integral",
+          "originalQuantity": "25 g",
+          "quantity": 25,
+          "unit": "g",
+          "measure": "1 fatia",
+          "calories": 68,
+          "carbs": 12.5,
+          "protein": 2.4,
+          "fat": 0.9
+        },
+        {
+          "foodId": "ovo-peso-sem-casca",
+          "name": "Ovo (peso sem casca)",
+          "originalQuantity": "50 g",
+          "quantity": 50,
+          "unit": "g",
+          "measure": "1 unidade",
+          "calories": 67,
+          "carbs": 0.3,
+          "protein": 6.5,
+          "fat": 4.5
+        },
+        {
+          "foodId": "clara-de-ovo",
+          "name": "Clara de ovo",
+          "originalQuantity": "66 g",
+          "quantity": 66,
+          "unit": "g",
+          "measure": "2 unidades",
+          "calories": 39,
+          "carbs": 0.7,
+          "protein": 8.8,
+          "fat": 0.1
+        },
+        {
+          "foodId": "queijo",
+          "name": "Queijo",
+          "originalQuantity": "45 g",
+          "quantity": 45,
+          "unit": "g",
+          "measure": "3 fatias finas",
+          "calories": 44,
+          "carbs": 1.5,
+          "protein": 5,
+          "fat": 1.9
+        },
+        {
+          "foodId": "tomate",
+          "name": "Tomate",
+          "originalQuantity": "50 g",
+          "quantity": 50,
+          "unit": "g",
+          "measure": "2 fatias médias",
+          "calories": 9,
+          "carbs": 1.6,
+          "protein": 0.6,
+          "fat": 0.1
+        },
+        {
+          "foodId": "azeite-untar-a-frigideira",
+          "name": "Azeite (untar a frigideira)",
+          "originalQuantity": "3 g",
+          "quantity": 3,
+          "unit": "g",
+          "measure": "½ colher de cha",
+          "calories": 27,
+          "carbs": 0,
+          "protein": 0,
+          "fat": 3
+        },
+        {
+          "foodId": "leite-desnatado",
+          "name": "Leite desnatado",
+          "originalQuantity": "150 mL",
+          "quantity": 150,
+          "unit": "ml",
+          "measure": "¾ de copo americano",
+          "calories": 51,
+          "carbs": 7.4,
+          "protein": 5,
+          "fat": 0.1
+        },
+        {
+          "foodId": "achocolatado-em-po",
+          "name": "Achocolatado em pó",
+          "originalQuantity": "10 g",
+          "quantity": 10,
+          "unit": "g",
+          "measure": "1 colher de sopa rasa",
+          "calories": 39,
+          "carbs": 8.5,
+          "protein": 0.5,
+          "fat": 0.3
+        },
+        {
+          "foodId": "mamao-papaia",
+          "name": "Mamão papaia",
+          "originalQuantity": "250 g",
+          "quantity": 250,
+          "unit": "g",
+          "measure": "1 unidade pequena",
+          "calories": 111,
+          "carbs": 26,
+          "protein": 1.2,
+          "fat": 0.2
+        }
+      ],
+      "original": {
+        "calories": 454,
+        "carbs": 58.4,
+        "protein": 29.9,
+        "fat": 11.2
+      }
+    },
+    {
+      "id": "original-0-1",
+      "day": 0,
+      "type": "Almoço",
+      "name": "Frango desfiado ao molho caseiro com arroz integral, feijão, salada colorida e brócolis",
+      "items": [
+        {
+          "foodId": "frango-desfiado-ao-molho-de-tomate",
+          "name": "Frango desfiado ao molho de tomate",
+          "originalQuantity": "200 g",
+          "quantity": 200,
+          "unit": "g",
+          "measure": "Aprox. 1 xicara",
+          "calories": 238,
+          "carbs": 7.9,
+          "protein": 34.2,
+          "fat": 7.8
+        },
+        {
+          "foodId": "arroz-integral-temperado",
+          "name": "Arroz integral temperado",
+          "originalQuantity": "130 g",
+          "quantity": 130,
+          "unit": "g",
+          "measure": "5 colheres de sopa",
+          "calories": 172,
+          "carbs": 34.9,
+          "protein": 3.4,
+          "fat": 2.1
+        },
+        {
+          "foodId": "feijao-carioca-temperado",
+          "name": "Feijão carioca temperado",
+          "originalQuantity": "100 g",
+          "quantity": 100,
+          "unit": "g",
+          "measure": "1 concha",
+          "calories": 87,
+          "carbs": 14.8,
+          "protein": 4.8,
+          "fat": 1
+        },
+        {
+          "foodId": "salada-colorida-alface-tomate-cenoura-ralada",
+          "name": "Salada colorida (alface, tomate, cenoura ralada)",
+          "originalQuantity": "130 g",
+          "quantity": 130,
+          "unit": "g",
+          "measure": "Livre",
+          "calories": 28,
+          "carbs": 4.8,
+          "protein": 1.6,
+          "fat": 0.3
+        },
+        {
+          "foodId": "brocolis-cozido",
+          "name": "Brócolis cozido",
+          "originalQuantity": "90 g",
+          "quantity": 90,
+          "unit": "g",
+          "measure": "1 xicara de cha",
+          "calories": 27,
+          "carbs": 4,
+          "protein": 1.9,
+          "fat": 0.5
+        },
+        {
+          "foodId": "azeite-de-oliva-finalizar-apos-reaquecer",
+          "name": "Azeite de oliva (finalizar após reaquecer)",
+          "originalQuantity": "8 g",
+          "quantity": 8,
+          "unit": "g",
+          "measure": "2 colheres de sopa",
+          "calories": 72,
+          "carbs": 0,
+          "protein": 0,
+          "fat": 8
+        }
+      ],
+      "original": {
+        "calories": 625,
+        "carbs": 66.3,
+        "protein": 45.8,
+        "fat": 19.6
+      }
+    },
+    {
+      "id": "original-0-2",
+      "day": 0,
+      "type": "Café da tarde",
+      "name": "Vitamina de whey com maçã e aveia",
+      "items": [
+        {
+          "foodId": "whey-protein",
+          "name": "Whey protein",
+          "originalQuantity": "30 g",
+          "quantity": 30,
+          "unit": "g",
+          "measure": "1 scoop",
+          "calories": 122,
+          "carbs": 3,
+          "protein": 24,
+          "fat": 1.5
+        },
+        {
+          "foodId": "leite-desnatado",
+          "name": "Leite desnatado",
+          "originalQuantity": "100 mL",
+          "quantity": 100,
+          "unit": "ml",
+          "measure": "½ copo americano",
+          "calories": 34,
+          "carbs": 4.9,
+          "protein": 3.3,
+          "fat": 0.1
+        },
+        {
+          "foodId": "maca",
+          "name": "Maçã",
+          "originalQuantity": "160 g",
+          "quantity": 160,
+          "unit": "g",
+          "measure": "1 unidade",
+          "calories": 99,
+          "carbs": 24.3,
+          "protein": 0.5,
+          "fat": 0
+        },
+        {
+          "foodId": "aveia-em-flocos",
+          "name": "Aveia em flocos",
+          "originalQuantity": "20 g",
+          "quantity": 20,
+          "unit": "g",
+          "measure": "2 colheres de sopa cheias",
+          "calories": 80,
+          "carbs": 13.3,
+          "protein": 2.8,
+          "fat": 1.7
+        }
+      ],
+      "original": {
+        "calories": 334,
+        "carbs": 45.5,
+        "protein": 30.6,
+        "fat": 3.3
+      }
+    },
+    {
+      "id": "original-0-3",
+      "day": 0,
+      "type": "Jantar",
+      "name": "Almôndegas ao sugo com arroz integral, cenoura e vagem, salada e laranja",
+      "items": [
+        {
+          "foodId": "almondegas-de-patinho-ao-molho-sugo",
+          "name": "Almôndegas de patinho ao molho sugo",
+          "originalQuantity": "1 porção (229 g)",
+          "quantity": 229,
+          "unit": "g",
+          "measure": "4 unidades",
+          "calories": 330,
+          "carbs": 14,
+          "protein": 39.2,
+          "fat": 13.1
+        },
+        {
+          "foodId": "arroz-integral-temperado",
+          "name": "Arroz integral temperado",
+          "originalQuantity": "90 g",
+          "quantity": 90,
+          "unit": "g",
+          "measure": "4 colheres de sopa cheias",
+          "calories": 119,
+          "carbs": 24.1,
+          "protein": 2.3,
+          "fat": 1.5
+        },
+        {
+          "foodId": "cenoura-cozida",
+          "name": "Cenoura cozida",
+          "originalQuantity": "40 g",
+          "quantity": 40,
+          "unit": "g",
+          "measure": "2 colheres de sopa",
+          "calories": 13,
+          "carbs": 2.7,
+          "protein": 0.3,
+          "fat": 0.1
+        },
+        {
+          "foodId": "vagem-cozida",
+          "name": "Vagem cozida",
+          "originalQuantity": "40 g",
+          "quantity": 40,
+          "unit": "g",
+          "measure": "2 colheres de sopa",
+          "calories": 11,
+          "carbs": 2.1,
+          "protein": 0.4,
+          "fat": 0.1
+        },
+        {
+          "foodId": "salada-colorida-alface-tomate-cenoura-ralada",
+          "name": "Salada colorida (alface, tomate, cenoura ralada)",
+          "originalQuantity": "130 g",
+          "quantity": 130,
+          "unit": "g",
+          "measure": "Livre",
+          "calories": 28,
+          "carbs": 4.8,
+          "protein": 1.6,
+          "fat": 0.3
+        },
+        {
+          "foodId": "azeite-de-oliva-finalizar-apos-reaquecer",
+          "name": "Azeite de oliva (finalizar após reaquecer)",
+          "originalQuantity": "6 g",
+          "quantity": 6,
+          "unit": "g",
+          "measure": "1 colher de cha",
+          "calories": 54,
+          "carbs": 0,
+          "protein": 0,
+          "fat": 6
+        },
+        {
+          "foodId": "laranja",
+          "name": "Laranja",
+          "originalQuantity": "80 g",
+          "quantity": 80,
+          "unit": "g",
+          "measure": "½ unidade",
+          "calories": 32,
+          "carbs": 7.1,
+          "protein": 0.8,
+          "fat": 0.1
+        }
+      ],
+      "original": {
+        "calories": 588,
+        "carbs": 54.9,
+        "protein": 44.6,
+        "fat": 21.1
+      }
+    },
+    {
+      "id": "original-1-0",
+      "day": 1,
+      "type": "Café da manhã",
+      "name": "Bowl de iogurte com aveia e fruta + ovos cozidos",
+      "items": [
+        {
+          "foodId": "iogurte-natural-desnatado",
+          "name": "Iogurte natural desnatado",
+          "originalQuantity": "250 g",
+          "quantity": 250,
+          "unit": "g",
+          "measure": "1 copo",
+          "calories": 103,
+          "carbs": 14.5,
+          "protein": 9.5,
+          "fat": 0.8
+        },
+        {
+          "foodId": "aveia-em-flocos",
+          "name": "Aveia em flocos",
+          "originalQuantity": "40 g",
+          "quantity": 40,
+          "unit": "g",
+          "measure": "4 colheres de sopa cheias",
+          "calories": 159,
+          "carbs": 26.6,
+          "protein": 5.6,
+          "fat": 3.4
+        },
+        {
+          "foodId": "morango",
+          "name": "Morango",
+          "originalQuantity": "190 g",
+          "quantity": 190,
+          "unit": "g",
+          "measure": "10 unidades",
+          "calories": 64,
+          "carbs": 12.9,
+          "protein": 1.7,
+          "fat": 0.6
+        },
+        {
+          "foodId": "ovo-cozido",
+          "name": "Ovo cozido",
+          "originalQuantity": "100 g",
+          "quantity": 100,
+          "unit": "g",
+          "measure": "2 unidades",
+          "calories": 141,
+          "carbs": 0.6,
+          "protein": 13.3,
+          "fat": 9.5
+        }
+      ],
+      "original": {
+        "calories": 467,
+        "carbs": 54.7,
+        "protein": 30.1,
+        "fat": 14.2
+      }
+    },
+    {
+      "id": "original-1-1",
+      "day": 1,
+      "type": "Almoço",
+      "name": "Carne moída com cenoura e tomate, arroz integral, feijão, salada de repolho e couve-flor",
+      "items": [
+        {
+          "foodId": "carne-moida-com-cenoura-e-tomate",
+          "name": "Carne moída com cenoura e tomate",
+          "originalQuantity": "1 porção (190 g)",
+          "quantity": 190,
+          "unit": "g",
+          "measure": "1 xicara",
+          "calories": 255,
+          "carbs": 7.2,
+          "protein": 34.2,
+          "fat": 10
+        },
+        {
+          "foodId": "arroz-integral-temperado",
+          "name": "Arroz integral temperado",
+          "originalQuantity": "150 g",
+          "quantity": 150,
+          "unit": "g",
+          "measure": "6 colheres de sopa cheias",
+          "calories": 199,
+          "carbs": 40.2,
+          "protein": 3.9,
+          "fat": 2.5
+        },
+        {
+          "foodId": "feijao-carioca-temperado",
+          "name": "Feijão carioca temperado",
+          "originalQuantity": "130 g",
+          "quantity": 130,
+          "unit": "g",
+          "measure": "1 concha media",
+          "calories": 113,
+          "carbs": 19.2,
+          "protein": 6.2,
+          "fat": 1.3
+        },
+        {
+          "foodId": "salada-de-repolho-tomate-e-cenoura",
+          "name": "Salada de repolho, tomate e cenoura",
+          "originalQuantity": "150 g",
+          "quantity": 150,
+          "unit": "g",
+          "measure": "Livre",
+          "calories": 35,
+          "carbs": 6.5,
+          "protein": 1.6,
+          "fat": 0.2
+        },
+        {
+          "foodId": "couve-flor-cozida-no-vapor",
+          "name": "Couve-flor cozida no vapor",
+          "originalQuantity": "80 g",
+          "quantity": 80,
+          "unit": "g",
+          "measure": "1 xicara de cha",
+          "calories": 18,
+          "carbs": 2.4,
+          "protein": 1.5,
+          "fat": 0.2
+        },
+        {
+          "foodId": "azeite-de-oliva-finalizar-apos-reaquecer",
+          "name": "Azeite de oliva (finalizar após reaquecer)",
+          "originalQuantity": "3 g",
+          "quantity": 3,
+          "unit": "g",
+          "measure": "½ colher de cha",
+          "calories": 27,
+          "carbs": 0,
+          "protein": 0,
+          "fat": 3
+        }
+      ],
+      "original": {
+        "calories": 646,
+        "carbs": 75.5,
+        "protein": 47.4,
+        "fat": 17.2
+      }
+    },
+    {
+      "id": "original-1-2",
+      "day": 1,
+      "type": "Café da tarde",
+      "name": "Creme de iogurte proteico (whey) com morango e aveia",
+      "items": [
+        {
+          "foodId": "whey-protein",
+          "name": "Whey protein",
+          "originalQuantity": "30 g",
+          "quantity": 30,
+          "unit": "g",
+          "measure": "1 scoop",
+          "calories": 122,
+          "carbs": 3,
+          "protein": 24,
+          "fat": 1.5
+        },
+        {
+          "foodId": "iogurte-natural-desnatado",
+          "name": "Iogurte natural desnatado",
+          "originalQuantity": "210 g",
+          "quantity": 210,
+          "unit": "g",
+          "measure": "1 copo",
+          "calories": 86,
+          "carbs": 12.2,
+          "protein": 8,
+          "fat": 0.6
+        },
+        {
+          "foodId": "morango",
+          "name": "Morango",
+          "originalQuantity": "130 g",
+          "quantity": 130,
+          "unit": "g",
+          "measure": "7 unidades",
+          "calories": 44,
+          "carbs": 8.8,
+          "protein": 1.2,
+          "fat": 0.4
+        },
+        {
+          "foodId": "aveia-em-flocos",
+          "name": "Aveia em flocos",
+          "originalQuantity": "20 g",
+          "quantity": 20,
+          "unit": "g",
+          "measure": "2 colheres de sopa cheias",
+          "calories": 80,
+          "carbs": 13.3,
+          "protein": 2.8,
+          "fat": 1.7
+        }
+      ],
+      "original": {
+        "calories": 331,
+        "carbs": 37.3,
+        "protein": 35.9,
+        "fat": 4.2
+      }
+    },
+    {
+      "id": "original-1-3",
+      "day": 1,
+      "type": "Jantar",
+      "name": "Carne suína ao molho de mostarda, batata-doce, brócolis, salada de alface e maçã",
+      "items": [
+        {
+          "foodId": "lombo-suino-ao-molho-de-mostarda-e-cebola",
+          "name": "Lombo suíno ao molho de mostarda e cebola",
+          "originalQuantity": "1 porção (175 g)",
+          "quantity": 175,
+          "unit": "g",
+          "measure": "",
+          "calories": 302,
+          "carbs": 4.7,
+          "protein": 32.7,
+          "fat": 16.9
+        },
+        {
+          "foodId": "batata-doce-cozida-com-azeite-e-alecrim",
+          "name": "Batata-doce cozida com azeite e alecrim",
+          "originalQuantity": "80 g",
+          "quantity": 80,
+          "unit": "g",
+          "measure": "½ unidade",
+          "calories": 71,
+          "carbs": 14.5,
+          "protein": 0.5,
+          "fat": 1.3
+        },
+        {
+          "foodId": "brocolis-cozido-no-vapor",
+          "name": "Brócolis cozido no vapor",
+          "originalQuantity": "80 g",
+          "quantity": 80,
+          "unit": "g",
+          "measure": "1 xicara de cha",
+          "calories": 24,
+          "carbs": 3.5,
+          "protein": 1.7,
+          "fat": 0.4
+        },
+        {
+          "foodId": "salada-de-alface-tomate-e-cebola",
+          "name": "Salada de alface, tomate e cebola",
+          "originalQuantity": "120 g",
+          "quantity": 120,
+          "unit": "g",
+          "measure": "Livre",
+          "calories": 22,
+          "carbs": 3.6,
+          "protein": 1.5,
+          "fat": 0.2
+        },
+        {
+          "foodId": "azeite-de-oliva-finalizar-apos-reaquecer",
+          "name": "Azeite de oliva (finalizar após reaquecer)",
+          "originalQuantity": "3 g",
+          "quantity": 3,
+          "unit": "g",
+          "measure": "½ colher de cha",
+          "calories": 27,
+          "carbs": 0,
+          "protein": 0,
+          "fat": 3
+        },
+        {
+          "foodId": "maca",
+          "name": "Maçã",
+          "originalQuantity": "200 g",
+          "quantity": 200,
+          "unit": "g",
+          "measure": "1 unidade",
+          "calories": 124,
+          "carbs": 30.4,
+          "protein": 0.6,
+          "fat": 0
+        }
+      ],
+      "original": {
+        "calories": 571,
+        "carbs": 56.8,
+        "protein": 36.9,
+        "fat": 21.8
+      }
+    },
+    {
+      "id": "original-2-0",
+      "day": 2,
+      "type": "Café da manhã",
+      "name": "Panqueca de aveia com requeijão light e morango, iogurte e laranja",
+      "items": [
+        {
+          "foodId": "aveia-em-flocos",
+          "name": "Aveia em flocos",
+          "originalQuantity": "35 g",
+          "quantity": 35,
+          "unit": "g",
+          "measure": "3 ½ colheres de sopa",
+          "calories": 139,
+          "carbs": 23.3,
+          "protein": 4.9,
+          "fat": 3
+        },
+        {
+          "foodId": "ovo-peso-sem-casca",
+          "name": "Ovo (peso sem casca)",
+          "originalQuantity": "50 g",
+          "quantity": 50,
+          "unit": "g",
+          "measure": "1 unidade",
+          "calories": 67,
+          "carbs": 0.3,
+          "protein": 6.5,
+          "fat": 4.5
+        },
+        {
+          "foodId": "clara-de-ovo",
+          "name": "Clara de ovo",
+          "originalQuantity": "66 g",
+          "quantity": 66,
+          "unit": "g",
+          "measure": "2 unidades",
+          "calories": 39,
+          "carbs": 0.7,
+          "protein": 8.8,
+          "fat": 0.1
+        },
+        {
+          "foodId": "leite-desnatado",
+          "name": "Leite desnatado (massa da panqueca)",
+          "originalQuantity": "50 mL",
+          "quantity": 50,
+          "unit": "ml",
+          "measure": "¼ de copo americano",
+          "calories": 17,
+          "carbs": 2.5,
+          "protein": 1.7,
+          "fat": 0.1
+        },
+        {
+          "foodId": "azeite-untar-a-frigideira",
+          "name": "Azeite (untar a frigideira)",
+          "originalQuantity": "3 g",
+          "quantity": 3,
+          "unit": "g",
+          "measure": "½ colher de cha",
+          "calories": 27,
+          "carbs": 0,
+          "protein": 0,
+          "fat": 3
+        },
+        {
+          "foodId": "requeijao-light",
+          "name": "Requeijão light",
+          "originalQuantity": "30 g",
+          "quantity": 30,
+          "unit": "g",
+          "measure": "1 colher de sopa cheia",
+          "calories": 42,
+          "carbs": 1.1,
+          "protein": 3.8,
+          "fat": 2.4
+        },
+        {
+          "foodId": "morango",
+          "name": "Morango",
+          "originalQuantity": "140 g",
+          "quantity": 140,
+          "unit": "g",
+          "measure": "7 unidades",
+          "calories": 47,
+          "carbs": 9.5,
+          "protein": 1.3,
+          "fat": 0.4
+        },
+        {
+          "foodId": "laranja",
+          "name": "Laranja",
+          "originalQuantity": "170 g",
+          "quantity": 170,
+          "unit": "g",
+          "measure": "1 unidade",
+          "calories": 69,
+          "carbs": 15.1,
+          "protein": 1.7,
+          "fat": 0.2
+        },
+        {
+          "foodId": "iogurte-natural-desnatado",
+          "name": "Iogurte natural desnatado",
+          "originalQuantity": "100 g",
+          "quantity": 100,
+          "unit": "g",
+          "measure": "½ copo",
+          "calories": 41,
+          "carbs": 5.8,
+          "protein": 3.8,
+          "fat": 0.3
+        }
+      ],
+      "original": {
+        "calories": 488,
+        "carbs": 58.4,
+        "protein": 32.4,
+        "fat": 13.9
+      }
+    },
+    {
+      "id": "original-2-1",
+      "day": 2,
+      "type": "Almoço",
+      "name": "Strogonoff leve de frango, arroz integral, lentilha, salada colorida e brócolis",
+      "items": [
+        {
+          "foodId": "strogonoff-leve-de-frango",
+          "name": "Strogonoff leve de frango",
+          "originalQuantity": "1 porção (222 g)",
+          "quantity": 222,
+          "unit": "g",
+          "measure": "",
+          "calories": 245,
+          "carbs": 8.2,
+          "protein": 35.5,
+          "fat": 7.8
+        },
+        {
+          "foodId": "arroz-integral-temperado",
+          "name": "Arroz integral temperado",
+          "originalQuantity": "140 g",
+          "quantity": 140,
+          "unit": "g",
+          "measure": "5 colheres de sopa cheias",
+          "calories": 185,
+          "carbs": 37.5,
+          "protein": 3.6,
+          "fat": 2.3
+        },
+        {
+          "foodId": "lentilha-refogada-com-cenoura",
+          "name": "Lentilha refogada com cenoura",
+          "originalQuantity": "60 g",
+          "quantity": 60,
+          "unit": "g",
+          "measure": "4 colheres de sopa",
+          "calories": 63,
+          "carbs": 10.5,
+          "protein": 3.8,
+          "fat": 0.6
+        },
+        {
+          "foodId": "salada-colorida-alface-tomate-cenoura-ralada",
+          "name": "Salada colorida (alface, tomate, cenoura ralada)",
+          "originalQuantity": "130 g",
+          "quantity": 130,
+          "unit": "g",
+          "measure": "Livre",
+          "calories": 28,
+          "carbs": 4.8,
+          "protein": 1.6,
+          "fat": 0.3
+        },
+        {
+          "foodId": "brocolis-cozido-no-vapor",
+          "name": "Brócolis cozido no vapor",
+          "originalQuantity": "80 g",
+          "quantity": 80,
+          "unit": "g",
+          "measure": "1 xicara de cha",
+          "calories": 24,
+          "carbs": 3.5,
+          "protein": 1.7,
+          "fat": 0.4
+        },
+        {
+          "foodId": "azeite-de-oliva-finalizar-apos-reaquecer",
+          "name": "Azeite de oliva (finalizar após reaquecer)",
+          "originalQuantity": "8 g",
+          "quantity": 8,
+          "unit": "g",
+          "measure": "2 colheres de cha rasas",
+          "calories": 72,
+          "carbs": 0,
+          "protein": 0,
+          "fat": 8
+        }
+      ],
+      "original": {
+        "calories": 618,
+        "carbs": 64.6,
+        "protein": 46.2,
+        "fat": 19.4
+      }
+    },
+    {
+      "id": "original-2-2",
+      "day": 2,
+      "type": "Café da tarde",
+      "name": "Mini-sanduíche de queijo e tomate, whey na água e mamão",
+      "items": [
+        {
+          "foodId": "whey-protein",
+          "name": "Whey protein",
+          "originalQuantity": "30 g",
+          "quantity": 30,
+          "unit": "g",
+          "measure": "1 scoop",
+          "calories": 122,
+          "carbs": 3,
+          "protein": 24,
+          "fat": 1.5
+        },
+        {
+          "foodId": "pao-de-forma-integral",
+          "name": "Pão de forma integral",
+          "originalQuantity": "25 g",
+          "quantity": 25,
+          "unit": "g",
+          "measure": "1 fatia",
+          "calories": 68,
+          "carbs": 12.5,
+          "protein": 2.4,
+          "fat": 0.9
+        },
+        {
+          "foodId": "queijo",
+          "name": "Queijo",
+          "originalQuantity": "30 g",
+          "quantity": 30,
+          "unit": "g",
+          "measure": "1 fatia",
+          "calories": 29,
+          "carbs": 1,
+          "protein": 3.3,
+          "fat": 1.3
+        },
+        {
+          "foodId": "tomate",
+          "name": "Tomate",
+          "originalQuantity": "50 g",
+          "quantity": 50,
+          "unit": "g",
+          "measure": "2 fatias medias",
+          "calories": 9,
+          "carbs": 1.6,
+          "protein": 0.6,
+          "fat": 0.1
+        },
+        {
+          "foodId": "mamao-papaia",
+          "name": "Mamão papaia",
+          "originalQuantity": "220 g",
+          "quantity": 220,
+          "unit": "g",
+          "measure": "1 unidade",
+          "calories": 98,
+          "carbs": 22.9,
+          "protein": 1.1,
+          "fat": 0.2
+        }
+      ],
+      "original": {
+        "calories": 325,
+        "carbs": 40.9,
+        "protein": 31.3,
+        "fat": 4
+      }
+    },
+    {
+      "id": "original-2-3",
+      "day": 2,
+      "type": "Jantar",
+      "name": "Carne de panela desfiada, arroz integral, feijão, cenoura e vagem, salada de repolho",
+      "items": [
+        {
+          "foodId": "carne-de-panela-desfiada-com-cenoura",
+          "name": "Carne de panela desfiada com cenoura",
+          "originalQuantity": "1 porção (200 g)",
+          "quantity": 200,
+          "unit": "g",
+          "measure": "1 xicara",
+          "calories": 257,
+          "carbs": 7.6,
+          "protein": 34.3,
+          "fat": 10
+        },
+        {
+          "foodId": "arroz-integral-temperado",
+          "name": "Arroz integral temperado",
+          "originalQuantity": "120 g",
+          "quantity": 120,
+          "unit": "g",
+          "measure": "5 colheres de sopa",
+          "calories": 159,
+          "carbs": 32.2,
+          "protein": 3.1,
+          "fat": 2
+        },
+        {
+          "foodId": "feijao-carioca-temperado",
+          "name": "Feijão carioca temperado",
+          "originalQuantity": "60 g",
+          "quantity": 60,
+          "unit": "g",
+          "measure": "½ concha",
+          "calories": 52,
+          "carbs": 8.9,
+          "protein": 2.9,
+          "fat": 0.6
+        },
+        {
+          "foodId": "cenoura-cozida",
+          "name": "Cenoura cozida",
+          "originalQuantity": "50 g",
+          "quantity": 50,
+          "unit": "g",
+          "measure": "2 colheres de sopa",
+          "calories": 16,
+          "carbs": 3.4,
+          "protein": 0.4,
+          "fat": 0.1
+        },
+        {
+          "foodId": "vagem-cozida",
+          "name": "Vagem cozida",
+          "originalQuantity": "40 g",
+          "quantity": 40,
+          "unit": "g",
+          "measure": "2 colheres de sopa",
+          "calories": 11,
+          "carbs": 2.1,
+          "protein": 0.4,
+          "fat": 0.1
+        },
+        {
+          "foodId": "salada-de-repolho-tomate-e-cenoura",
+          "name": "Salada de repolho, tomate e cenoura",
+          "originalQuantity": "150 g",
+          "quantity": 150,
+          "unit": "g",
+          "measure": "Livre",
+          "calories": 35,
+          "carbs": 6.5,
+          "protein": 1.6,
+          "fat": 0.2
+        },
+        {
+          "foodId": "azeite-de-oliva-finalizar-apos-reaquecer",
+          "name": "Azeite de oliva (finalizar após reaquecer)",
+          "originalQuantity": "5 g",
+          "quantity": 5,
+          "unit": "g",
+          "measure": "1 colher de cha rasa",
+          "calories": 45,
+          "carbs": 0,
+          "protein": 0,
+          "fat": 5
+        }
+      ],
+      "original": {
+        "calories": 575,
+        "carbs": 60.6,
+        "protein": 42.7,
+        "fat": 18
+      }
+    }
+  ],
+  "dayTotals": {
+    "0": {
+      "calories": 2001,
+      "carbs": 225.2,
+      "protein": 150.9,
+      "fat": 55.2
+    },
+    "1": {
+      "calories": 2015,
+      "carbs": 224.3,
+      "protein": 150.3,
+      "fat": 57.4
+    },
+    "2": {
+      "calories": 2005,
+      "carbs": 224.5,
+      "protein": 152.5,
+      "fat": 55.3
+    },
+    "3": {
+      "calories": 2004,
+      "carbs": 225.1,
+      "protein": 149.7,
+      "fat": 56
+    },
+    "4": {
+      "calories": 2000,
+      "carbs": 224.9,
+      "protein": 149.9,
+      "fat": 55.6
+    },
+    "5": {
+      "calories": 2001,
+      "carbs": 224.9,
+      "protein": 150.3,
+      "fat": 55.5
+    },
+    "6": {
+      "calories": 2005,
+      "carbs": 224.2,
+      "protein": 151.3,
+      "fat": 55.9
+    }
+  },
+  "guidelines": [
+    {
+      "category": "Alimentação consciente",
+      "text": "Procure comer com calma, mastigando bem os alimentos e fazendo pequenas pausas durante as refeições.\nEvite comer muito rápido ou diretamente de embalagens. Sempre que possível, coloque a porção em um prato e procure prestar atenção ao momento da refeição.",
+      "source": "Cardapio do mo.docx"
+    },
+    {
+      "category": "Saciedade",
+      "text": "Coma pequenas porções de cada vez, percebendo os sinais de fome e saciedade do seu corpo. Não é necessário terminar o prato rapidamente.\nEvite ficar longos períodos sem comer, pois isso pode aumentar muito a fome e favorecer episódios de exagero alimentar.\nNão compense uma refeição em que comeu mais do que o habitual pulando refeições ou restringindo a alimentação no restante do dia. Retome normalmente o planejamento na refeição seguinte.\nProcure identificar se a vontade de comer está relacionada à fome física, à ansiedade, ao estresse ou ao hábito de beliscar.\nImportante: o objetivo não é passar fome ou restringir excessivamente a alimentação, mas desenvolver uma rotina alimentar que proporcione saciedade e seja possível de manter.",
+      "source": "Cardapio do mo.docx"
+    },
+    {
+      "category": "Consumo de vegetais",
+      "text": "Aproveite para consumir uma boa quantidade de saladas e vegetais nas refeições principais.\nUma boa estratégia é começar a refeição pela salada, consumindo-a antes do prato principal. Isso pode contribuir para a saciedade.\nNão é necessário pesar individualmente as folhas e os vegetais não amiláceos utilizados na salada. Consuma uma quantidade generosa, respeitando sua fome e preferência.\nVarie os ingredientes: alface, rúcula, agrião, tomate, pepino, cenoura, repolho, brócolis, couve-flor e outros vegetais.\nPrefira temperos naturais, limão, vinagre e ervas. Atenção à quantidade de azeite, molhos e outros acompanhamentos, pois eles também acrescentam calorias.\nEm dias de maior fome, aumentar o volume de saladas e vegetais é uma boa estratégia para deixar a refeição mais volumosa e satisfatória, sem aumentar muito o valor energético.",
+      "source": "Cardapio do mo.docx"
+    },
+    {
+      "category": "Substituições alimentares",
+      "text": "O cardápio elaborado é uma sugestão de organização alimentar. Não precisa ser seguido de maneira rígida ou exatamente igual todos os dias.\nVocê pode repetir uma refeição em dois ou mais dias da semana, caso tenha gostado ou prefira praticidade.\nTambém pode trocar a ordem das refeições e adaptar as preparações conforme sua rotina.\nOs alimentos podem ser substituídos por outras opções, desde que sejam respeitadas quantidades e equivalências nutricionais.\nAo substituir arroz, batata, pão, carnes, ovos, frutas ou outros alimentos, procure considerar as diferenças de calorias e macronutrientes.\nAs frutas indicadas no cardápio foram escolhidas para permitir o cálculo nutricional das refeições. Caso queira consumir outra fruta, é possível fazer a substituição, considerando uma porção equivalente.\nO mais importante é preservar, ao longo do dia, a quantidade planejada de calorias, carboidratos, proteínas e lipídios. Em caso de dúvida sobre uma substituição, consulte sua nutri favorita.",
+      "source": "Cardapio do mo.docx"
+    },
+    {
+      "category": "Consumo de fibras",
+      "text": "O cardápio contém boas fontes de fibras, como frutas, verduras, legumes, cereais e leguminosas.\nAs fibras são importantes porque:\nContribuem para o funcionamento intestinal.\nAuxiliam na formação e no trânsito das fezes.\nAumentam a sensação de saciedade.\nAjudam a tornar as refeições mais volumosas e satisfatórias.\nProcure manter o consumo desses alimentos diariamente e variar as fontes de fibras.\nAumente o consumo gradualmente, especialmente se não estiver habituado a uma alimentação rica em fibras, para evitar desconfortos como gases e distensão abdominal.\nLembre-se de que a ingestão adequada de água também é importante para o bom funcionamento intestinal.",
+      "source": "Cardapio do mo.docx"
+    },
+    {
+      "category": "Hidratação",
+      "text": "A hidratação deve ser mantida ao longo de todo o dia, não apenas durante as refeições.\nConsiderando o peso atual de 100 kg, uma estimativa inicial de 30 a 35 ml de água por kg corresponde a aproximadamente 3 a 3,5 litros por dia.\nEssa quantidade é uma referência inicial, que pode variar conforme temperatura, transpiração, intensidade dos exercícios e necessidades individuais.\nAlgumas dicas para facilitar:\nTenha sempre uma garrafa de água por perto.\nDistribua o consumo ao longo do dia.\nBeba água antes, durante e depois dos treinos, conforme a necessidade.\nObserve a coloração da urina: uma coloração amarelo-clara geralmente é um indicativo de hidratação adequada.\nÁgua com gás também pode fazer parte da hidratação. O refrigerante zero pode ser mantido com moderação, mas não deve substituir a água como principal fonte de hidratação.",
+      "source": "Cardapio do mo.docx"
+    },
+    {
+      "category": "Organização da rotina",
+      "text": "Procure manter horários relativamente regulares para as refeições.\nOrganize as marmitas com antecedência para evitar depender de lanches comprados na rua.\nDeixe opções práticas disponíveis, como frutas, iogurte, ovos e outras preparações previstas no planejamento.\nEvite sair de casa por muitas horas sem ter se alimentado ou sem uma opção de lanche disponível.\nProcure manter uma rotina alimentar mesmo nos finais de semana, sem necessidade de abrir mão de momentos sociais.",
+      "source": "Cardapio do mo.docx"
+    },
+    {
+      "category": "Constância alimentar",
+      "text": "O emagrecimento é um processo gradual. Não é necessário acertar todas as refeições ou seguir o cardápio perfeitamente todos os dias.\nO mais importante é manter a constância, respeitar as orientações, fazer boas escolhas na maior parte do tempo e evitar comportamentos muito restritivos..\nLembre-se: o objetivo é construir hábitos alimentares saudáveis, sustentáveis e compatíveis com sua rotina.",
+      "source": "Cardapio do mo.docx"
+    }
+  ]
+}

@@ -1,0 +1,2548 @@
+{
+  "fonte": "Cardapio do mo.docx",
+  "metas": {
+    "kcal": 2000,
+    "carboidratos_g": 225,
+    "proteinas_g": 150,
+    "gorduras_g": 55.6,
+    "agua_ml": 3000,
+    "agua_faixa_ml": [
+      3000,
+      3500
+    ]
+  },
+  "dias": [
+    {
+      "dia": "Segunda-feira",
+      "status": "disponivel",
+      "total_documento": {
+        "kcal": 2001.0,
+        "carboidratos_g": 225.2,
+        "proteinas_g": 150.9,
+        "gorduras_g": 55.2
+      }
+    },
+    {
+      "dia": "Terça-feira",
+      "status": "disponivel",
+      "total_documento": {
+        "kcal": 2015.0,
+        "carboidratos_g": 224.3,
+        "proteinas_g": 150.3,
+        "gorduras_g": 57.4
+      }
+    },
+    {
+      "dia": "Quarta-feira",
+      "status": "disponivel",
+      "total_documento": {
+        "kcal": 2005.0,
+        "carboidratos_g": 224.5,
+        "proteinas_g": 152.5,
+        "gorduras_g": 55.3
+      }
+    },
+    {
+      "dia": "Quinta-feira",
+      "status": "pendente",
+      "total_documento": {
+        "kcal": 2004.0,
+        "carboidratos_g": 225.1,
+        "proteinas_g": 149.7,
+        "gorduras_g": 56.0
+      }
+    },
+    {
+      "dia": "Sexta-feira",
+      "status": "pendente",
+      "total_documento": {
+        "kcal": 2000.0,
+        "carboidratos_g": 224.9,
+        "proteinas_g": 149.9,
+        "gorduras_g": 55.6
+      }
+    },
+    {
+      "dia": "Sábado",
+      "status": "pendente",
+      "total_documento": {
+        "kcal": 2001.0,
+        "carboidratos_g": 224.9,
+        "proteinas_g": 150.3,
+        "gorduras_g": 55.5
+      }
+    },
+    {
+      "dia": "Domingo",
+      "status": "pendente",
+      "total_documento": {
+        "kcal": 2005.0,
+        "carboidratos_g": 224.2,
+        "proteinas_g": 151.3,
+        "gorduras_g": 55.9
+      }
+    }
+  ],
+  "refeicoes": [
+    {
+      "id": "M01",
+      "dia": "Segunda-feira",
+      "refeicao": "Café da manhã",
+      "titulo": "Omelete recheada com queijo e tomate, pão integral e mamão",
+      "total_documento": {
+        "kcal": 454.0,
+        "carboidratos_g": 58.4,
+        "proteinas_g": 29.9,
+        "gorduras_g": 11.2
+      },
+      "itens": [
+        {
+          "alimento_id": "A001",
+          "nome_original": "Pão de forma integral",
+          "quantidade_original": "25 g",
+          "quantidade": 25,
+          "unidade": "g",
+          "medida_caseira": "1 fatia",
+          "kcal": 68.0,
+          "carboidratos_g": 12.5,
+          "proteinas_g": 2.4,
+          "gorduras_g": 0.9
+        },
+        {
+          "alimento_id": "A002",
+          "nome_original": "Ovo (peso sem casca)",
+          "quantidade_original": "50 g",
+          "quantidade": 50,
+          "unidade": "g",
+          "medida_caseira": "1 unidade",
+          "kcal": 67.0,
+          "carboidratos_g": 0.3,
+          "proteinas_g": 6.5,
+          "gorduras_g": 4.5
+        },
+        {
+          "alimento_id": "A003",
+          "nome_original": "Clara de ovo",
+          "quantidade_original": "66 g",
+          "quantidade": 66,
+          "unidade": "g",
+          "medida_caseira": "2 unidades",
+          "kcal": 39.0,
+          "carboidratos_g": 0.7,
+          "proteinas_g": 8.8,
+          "gorduras_g": 0.1
+        },
+        {
+          "alimento_id": "A004",
+          "nome_original": "Queijo",
+          "quantidade_original": "45 g",
+          "quantidade": 45,
+          "unidade": "g",
+          "medida_caseira": "3 fatias finas",
+          "kcal": 44.0,
+          "carboidratos_g": 1.5,
+          "proteinas_g": 5.0,
+          "gorduras_g": 1.9
+        },
+        {
+          "alimento_id": "A005",
+          "nome_original": "Tomate",
+          "quantidade_original": "50 g",
+          "quantidade": 50,
+          "unidade": "g",
+          "medida_caseira": "2 fatias médias",
+          "kcal": 9.0,
+          "carboidratos_g": 1.6,
+          "proteinas_g": 0.6,
+          "gorduras_g": 0.1
+        },
+        {
+          "alimento_id": "A006",
+          "nome_original": "Azeite (untar a frigideira)",
+          "quantidade_original": "3 g",
+          "quantidade": 3,
+          "unidade": "g",
+          "medida_caseira": "½ colher de cha",
+          "kcal": 27.0,
+          "carboidratos_g": 0.0,
+          "proteinas_g": 0.0,
+          "gorduras_g": 3.0
+        },
+        {
+          "alimento_id": "A007",
+          "nome_original": "Leite desnatado",
+          "quantidade_original": "150 mL",
+          "quantidade": 150,
+          "unidade": "mL",
+          "medida_caseira": "¾ de copo americano",
+          "kcal": 51.0,
+          "carboidratos_g": 7.4,
+          "proteinas_g": 5.0,
+          "gorduras_g": 0.1
+        },
+        {
+          "alimento_id": "A008",
+          "nome_original": "Achocolatado em pó",
+          "quantidade_original": "10 g",
+          "quantidade": 10,
+          "unidade": "g",
+          "medida_caseira": "1 colher de sopa rasa",
+          "kcal": 39.0,
+          "carboidratos_g": 8.5,
+          "proteinas_g": 0.5,
+          "gorduras_g": 0.3
+        },
+        {
+          "alimento_id": "A009",
+          "nome_original": "Mamão papaia",
+          "quantidade_original": "250 g",
+          "quantidade": 250,
+          "unidade": "g",
+          "medida_caseira": "1 unidade pequena",
+          "kcal": 111.0,
+          "carboidratos_g": 26.0,
+          "proteinas_g": 1.2,
+          "gorduras_g": 0.2
+        }
+      ],
+      "total_calculado": {
+        "kcal": 455.0,
+        "carboidratos_g": 58.5,
+        "proteinas_g": 30.0,
+        "gorduras_g": 11.1
+      }
+    },
+    {
+      "id": "M02",
+      "dia": "Segunda-feira",
+      "refeicao": "Almoço",
+      "titulo": "Frango desfiado ao molho caseiro com arroz integral, feijão, salada colorida e brócolis",
+      "total_documento": {
+        "kcal": 625.0,
+        "carboidratos_g": 66.3,
+        "proteinas_g": 45.8,
+        "gorduras_g": 19.6
+      },
+      "itens": [
+        {
+          "alimento_id": "A010",
+          "nome_original": "Frango desfiado ao molho de tomate",
+          "quantidade_original": "200 g",
+          "quantidade": 200,
+          "unidade": "g",
+          "medida_caseira": "Aprox. 1 xicara",
+          "kcal": 238.0,
+          "carboidratos_g": 7.9,
+          "proteinas_g": 34.2,
+          "gorduras_g": 7.8
+        },
+        {
+          "alimento_id": "A011",
+          "nome_original": "Arroz integral temperado",
+          "quantidade_original": "130 g",
+          "quantidade": 130,
+          "unidade": "g",
+          "medida_caseira": "5 colheres de sopa",
+          "kcal": 172.0,
+          "carboidratos_g": 34.9,
+          "proteinas_g": 3.4,
+          "gorduras_g": 2.1
+        },
+        {
+          "alimento_id": "A012",
+          "nome_original": "Feijão carioca temperado",
+          "quantidade_original": "100 g",
+          "quantidade": 100,
+          "unidade": "g",
+          "medida_caseira": "1 concha",
+          "kcal": 87.0,
+          "carboidratos_g": 14.8,
+          "proteinas_g": 4.8,
+          "gorduras_g": 1.0
+        },
+        {
+          "alimento_id": "A013",
+          "nome_original": "Salada colorida (alface, tomate, cenoura ralada)",
+          "quantidade_original": "130 g",
+          "quantidade": 130,
+          "unidade": "g",
+          "medida_caseira": "Livre",
+          "kcal": 28.0,
+          "carboidratos_g": 4.8,
+          "proteinas_g": 1.6,
+          "gorduras_g": 0.3
+        },
+        {
+          "alimento_id": "A014",
+          "nome_original": "Brócolis cozido",
+          "quantidade_original": "90 g",
+          "quantidade": 90,
+          "unidade": "g",
+          "medida_caseira": "1 xicara de cha",
+          "kcal": 27.0,
+          "carboidratos_g": 4.0,
+          "proteinas_g": 1.9,
+          "gorduras_g": 0.5
+        },
+        {
+          "alimento_id": "A006",
+          "nome_original": "Azeite de oliva (finalizar após reaquecer)",
+          "quantidade_original": "8 g",
+          "quantidade": 8,
+          "unidade": "g",
+          "medida_caseira": "2 colheres de sopa",
+          "kcal": 72.0,
+          "carboidratos_g": 0.0,
+          "proteinas_g": 0.0,
+          "gorduras_g": 8.0
+        }
+      ],
+      "total_calculado": {
+        "kcal": 624.0,
+        "carboidratos_g": 66.4,
+        "proteinas_g": 45.9,
+        "gorduras_g": 19.7
+      }
+    },
+    {
+      "id": "M03",
+      "dia": "Segunda-feira",
+      "refeicao": "Café da tarde / lanche",
+      "titulo": "Vitamina de whey com maçã e aveia",
+      "total_documento": {
+        "kcal": 334.0,
+        "carboidratos_g": 45.5,
+        "proteinas_g": 30.6,
+        "gorduras_g": 3.3
+      },
+      "itens": [
+        {
+          "alimento_id": "A015",
+          "nome_original": "Whey protein",
+          "quantidade_original": "30 g",
+          "quantidade": 30,
+          "unidade": "g",
+          "medida_caseira": "1 scoop",
+          "kcal": 122.0,
+          "carboidratos_g": 3.0,
+          "proteinas_g": 24.0,
+          "gorduras_g": 1.5
+        },
+        {
+          "alimento_id": "A007",
+          "nome_original": "Leite desnatado",
+          "quantidade_original": "100 mL",
+          "quantidade": 100,
+          "unidade": "mL",
+          "medida_caseira": "½ copo americano",
+          "kcal": 34.0,
+          "carboidratos_g": 4.9,
+          "proteinas_g": 3.3,
+          "gorduras_g": 0.1
+        },
+        {
+          "alimento_id": "A016",
+          "nome_original": "Maçã",
+          "quantidade_original": "160 g",
+          "quantidade": 160,
+          "unidade": "g",
+          "medida_caseira": "1 unidade",
+          "kcal": 99.0,
+          "carboidratos_g": 24.3,
+          "proteinas_g": 0.5,
+          "gorduras_g": 0.0
+        },
+        {
+          "alimento_id": "A017",
+          "nome_original": "Aveia em flocos",
+          "quantidade_original": "20 g",
+          "quantidade": 20,
+          "unidade": "g",
+          "medida_caseira": "2 colheres de sopa cheias",
+          "kcal": 80.0,
+          "carboidratos_g": 13.3,
+          "proteinas_g": 2.8,
+          "gorduras_g": 1.7
+        }
+      ],
+      "total_calculado": {
+        "kcal": 335.0,
+        "carboidratos_g": 45.5,
+        "proteinas_g": 30.6,
+        "gorduras_g": 3.3
+      }
+    },
+    {
+      "id": "M04",
+      "dia": "Segunda-feira",
+      "refeicao": "Jantar",
+      "titulo": "Almôndegas ao sugo com arroz integral, cenoura e vagem, salada e laranja",
+      "total_documento": {
+        "kcal": 588.0,
+        "carboidratos_g": 54.9,
+        "proteinas_g": 44.6,
+        "gorduras_g": 21.1
+      },
+      "itens": [
+        {
+          "alimento_id": "A018",
+          "nome_original": "Almôndegas de patinho ao molho sugo",
+          "quantidade_original": "1 porção (229 g)",
+          "quantidade": 229,
+          "unidade": "g",
+          "medida_caseira": "4 unidades",
+          "kcal": 330.0,
+          "carboidratos_g": 14.0,
+          "proteinas_g": 39.2,
+          "gorduras_g": 13.1
+        },
+        {
+          "alimento_id": "A011",
+          "nome_original": "Arroz integral temperado",
+          "quantidade_original": "90 g",
+          "quantidade": 90,
+          "unidade": "g",
+          "medida_caseira": "4 colheres de sopa cheias",
+          "kcal": 119.0,
+          "carboidratos_g": 24.1,
+          "proteinas_g": 2.3,
+          "gorduras_g": 1.5
+        },
+        {
+          "alimento_id": "A019",
+          "nome_original": "Cenoura cozida",
+          "quantidade_original": "40 g",
+          "quantidade": 40,
+          "unidade": "g",
+          "medida_caseira": "2 colheres de sopa",
+          "kcal": 13.0,
+          "carboidratos_g": 2.7,
+          "proteinas_g": 0.3,
+          "gorduras_g": 0.1
+        },
+        {
+          "alimento_id": "A020",
+          "nome_original": "Vagem cozida",
+          "quantidade_original": "40 g",
+          "quantidade": 40,
+          "unidade": "g",
+          "medida_caseira": "2 colheres de sopa",
+          "kcal": 11.0,
+          "carboidratos_g": 2.1,
+          "proteinas_g": 0.4,
+          "gorduras_g": 0.1
+        },
+        {
+          "alimento_id": "A013",
+          "nome_original": "Salada colorida (alface, tomate, cenoura ralada)",
+          "quantidade_original": "130 g",
+          "quantidade": 130,
+          "unidade": "g",
+          "medida_caseira": "Livre",
+          "kcal": 28.0,
+          "carboidratos_g": 4.8,
+          "proteinas_g": 1.6,
+          "gorduras_g": 0.3
+        },
+        {
+          "alimento_id": "A006",
+          "nome_original": "Azeite de oliva (finalizar após reaquecer)",
+          "quantidade_original": "6 g",
+          "quantidade": 6,
+          "unidade": "g",
+          "medida_caseira": "1 colher de cha",
+          "kcal": 54.0,
+          "carboidratos_g": 0.0,
+          "proteinas_g": 0.0,
+          "gorduras_g": 6.0
+        },
+        {
+          "alimento_id": "A021",
+          "nome_original": "Laranja",
+          "quantidade_original": "80 g",
+          "quantidade": 80,
+          "unidade": "g",
+          "medida_caseira": "½ unidade",
+          "kcal": 32.0,
+          "carboidratos_g": 7.1,
+          "proteinas_g": 0.8,
+          "gorduras_g": 0.1
+        }
+      ],
+      "total_calculado": {
+        "kcal": 587.0,
+        "carboidratos_g": 54.8,
+        "proteinas_g": 44.6,
+        "gorduras_g": 21.2
+      }
+    },
+    {
+      "id": "M05",
+      "dia": "Terça-feira",
+      "refeicao": "Café da manhã",
+      "titulo": "Bowl de iogurte com aveia e fruta + ovos cozidos",
+      "total_documento": {
+        "kcal": 467.0,
+        "carboidratos_g": 54.7,
+        "proteinas_g": 30.1,
+        "gorduras_g": 14.2
+      },
+      "itens": [
+        {
+          "alimento_id": "A022",
+          "nome_original": "Iogurte natural desnatado",
+          "quantidade_original": "250 g",
+          "quantidade": 250,
+          "unidade": "g",
+          "medida_caseira": "1 copo",
+          "kcal": 103.0,
+          "carboidratos_g": 14.5,
+          "proteinas_g": 9.5,
+          "gorduras_g": 0.8
+        },
+        {
+          "alimento_id": "A017",
+          "nome_original": "Aveia em flocos",
+          "quantidade_original": "40 g",
+          "quantidade": 40,
+          "unidade": "g",
+          "medida_caseira": "4 colheres de sopa cheias",
+          "kcal": 159.0,
+          "carboidratos_g": 26.6,
+          "proteinas_g": 5.6,
+          "gorduras_g": 3.4
+        },
+        {
+          "alimento_id": "A023",
+          "nome_original": "Morango",
+          "quantidade_original": "190 g",
+          "quantidade": 190,
+          "unidade": "g",
+          "medida_caseira": "10 unidades",
+          "kcal": 64.0,
+          "carboidratos_g": 12.9,
+          "proteinas_g": 1.7,
+          "gorduras_g": 0.6
+        },
+        {
+          "alimento_id": "A024",
+          "nome_original": "Ovo cozido",
+          "quantidade_original": "100 g",
+          "quantidade": 100,
+          "unidade": "g",
+          "medida_caseira": "2 unidades",
+          "kcal": 141.0,
+          "carboidratos_g": 0.6,
+          "proteinas_g": 13.3,
+          "gorduras_g": 9.5
+        }
+      ],
+      "total_calculado": {
+        "kcal": 467.0,
+        "carboidratos_g": 54.6,
+        "proteinas_g": 30.1,
+        "gorduras_g": 14.3
+      }
+    },
+    {
+      "id": "M06",
+      "dia": "Terça-feira",
+      "refeicao": "Almoço",
+      "titulo": "Carne moída com cenoura e tomate, arroz integral, feijão, salada de repolho e couve-flor",
+      "total_documento": {
+        "kcal": 646.0,
+        "carboidratos_g": 75.5,
+        "proteinas_g": 47.4,
+        "gorduras_g": 17.2
+      },
+      "itens": [
+        {
+          "alimento_id": "A025",
+          "nome_original": "Carne moída com cenoura e tomate",
+          "quantidade_original": "1 porção (190 g)",
+          "quantidade": 190,
+          "unidade": "g",
+          "medida_caseira": "1 xicara",
+          "kcal": 255.0,
+          "carboidratos_g": 7.2,
+          "proteinas_g": 34.2,
+          "gorduras_g": 10.0
+        },
+        {
+          "alimento_id": "A011",
+          "nome_original": "Arroz integral temperado",
+          "quantidade_original": "150 g",
+          "quantidade": 150,
+          "unidade": "g",
+          "medida_caseira": "6 colheres de sopa cheias",
+          "kcal": 199.0,
+          "carboidratos_g": 40.2,
+          "proteinas_g": 3.9,
+          "gorduras_g": 2.5
+        },
+        {
+          "alimento_id": "A012",
+          "nome_original": "Feijão carioca temperado",
+          "quantidade_original": "130 g",
+          "quantidade": 130,
+          "unidade": "g",
+          "medida_caseira": "1 concha media",
+          "kcal": 113.0,
+          "carboidratos_g": 19.2,
+          "proteinas_g": 6.2,
+          "gorduras_g": 1.3
+        },
+        {
+          "alimento_id": "A026",
+          "nome_original": "Salada de repolho, tomate e cenoura",
+          "quantidade_original": "150 g",
+          "quantidade": 150,
+          "unidade": "g",
+          "medida_caseira": "Livre",
+          "kcal": 35.0,
+          "carboidratos_g": 6.5,
+          "proteinas_g": 1.6,
+          "gorduras_g": 0.2
+        },
+        {
+          "alimento_id": "A027",
+          "nome_original": "Couve-flor cozida no vapor",
+          "quantidade_original": "80 g",
+          "quantidade": 80,
+          "unidade": "g",
+          "medida_caseira": "1 xicara de cha",
+          "kcal": 18.0,
+          "carboidratos_g": 2.4,
+          "proteinas_g": 1.5,
+          "gorduras_g": 0.2
+        },
+        {
+          "alimento_id": "A006",
+          "nome_original": "Azeite de oliva (finalizar após reaquecer)",
+          "quantidade_original": "3 g",
+          "quantidade": 3,
+          "unidade": "g",
+          "medida_caseira": "½ colher de cha",
+          "kcal": 27.0,
+          "carboidratos_g": 0.0,
+          "proteinas_g": 0.0,
+          "gorduras_g": 3.0
+        }
+      ],
+      "total_calculado": {
+        "kcal": 647.0,
+        "carboidratos_g": 75.5,
+        "proteinas_g": 47.4,
+        "gorduras_g": 17.2
+      }
+    },
+    {
+      "id": "M07",
+      "dia": "Terça-feira",
+      "refeicao": "Café da tarde / lanche",
+      "titulo": "Creme de iogurte proteico (whey) com morango e aveia",
+      "total_documento": {
+        "kcal": 331.0,
+        "carboidratos_g": 37.3,
+        "proteinas_g": 35.9,
+        "gorduras_g": 4.2
+      },
+      "itens": [
+        {
+          "alimento_id": "A015",
+          "nome_original": "Whey protein",
+          "quantidade_original": "30 g",
+          "quantidade": 30,
+          "unidade": "g",
+          "medida_caseira": "1 scoop",
+          "kcal": 122.0,
+          "carboidratos_g": 3.0,
+          "proteinas_g": 24.0,
+          "gorduras_g": 1.5
+        },
+        {
+          "alimento_id": "A022",
+          "nome_original": "Iogurte natural desnatado",
+          "quantidade_original": "210 g",
+          "quantidade": 210,
+          "unidade": "g",
+          "medida_caseira": "1 copo",
+          "kcal": 86.0,
+          "carboidratos_g": 12.2,
+          "proteinas_g": 8.0,
+          "gorduras_g": 0.6
+        },
+        {
+          "alimento_id": "A023",
+          "nome_original": "Morango",
+          "quantidade_original": "130 g",
+          "quantidade": 130,
+          "unidade": "g",
+          "medida_caseira": "7 unidades",
+          "kcal": 44.0,
+          "carboidratos_g": 8.8,
+          "proteinas_g": 1.2,
+          "gorduras_g": 0.4
+        },
+        {
+          "alimento_id": "A017",
+          "nome_original": "Aveia em flocos",
+          "quantidade_original": "20 g",
+          "quantidade": 20,
+          "unidade": "g",
+          "medida_caseira": "2 colheres de sopa cheias",
+          "kcal": 80.0,
+          "carboidratos_g": 13.3,
+          "proteinas_g": 2.8,
+          "gorduras_g": 1.7
+        }
+      ],
+      "total_calculado": {
+        "kcal": 332.0,
+        "carboidratos_g": 37.3,
+        "proteinas_g": 36.0,
+        "gorduras_g": 4.2
+      }
+    },
+    {
+      "id": "M08",
+      "dia": "Terça-feira",
+      "refeicao": "Jantar",
+      "titulo": "Carne suína ao molho de mostarda, batata-doce, brócolis, salada de alface e maçã",
+      "total_documento": {
+        "kcal": 571.0,
+        "carboidratos_g": 56.8,
+        "proteinas_g": 36.9,
+        "gorduras_g": 21.8
+      },
+      "itens": [
+        {
+          "alimento_id": "A028",
+          "nome_original": "Lombo suíno ao molho de mostarda e cebola",
+          "quantidade_original": "1 porção (175 g)",
+          "quantidade": 175,
+          "unidade": "g",
+          "medida_caseira": "",
+          "kcal": 302.0,
+          "carboidratos_g": 4.7,
+          "proteinas_g": 32.7,
+          "gorduras_g": 16.9
+        },
+        {
+          "alimento_id": "A029",
+          "nome_original": "Batata-doce cozida com azeite e alecrim",
+          "quantidade_original": "80 g",
+          "quantidade": 80,
+          "unidade": "g",
+          "medida_caseira": "½ unidade",
+          "kcal": 71.0,
+          "carboidratos_g": 14.5,
+          "proteinas_g": 0.5,
+          "gorduras_g": 1.3
+        },
+        {
+          "alimento_id": "A030",
+          "nome_original": "Brócolis cozido no vapor",
+          "quantidade_original": "80 g",
+          "quantidade": 80,
+          "unidade": "g",
+          "medida_caseira": "1 xicara de cha",
+          "kcal": 24.0,
+          "carboidratos_g": 3.5,
+          "proteinas_g": 1.7,
+          "gorduras_g": 0.4
+        },
+        {
+          "alimento_id": "A031",
+          "nome_original": "Salada de alface, tomate e cebola",
+          "quantidade_original": "120 g",
+          "quantidade": 120,
+          "unidade": "g",
+          "medida_caseira": "Livre",
+          "kcal": 22.0,
+          "carboidratos_g": 3.6,
+          "proteinas_g": 1.5,
+          "gorduras_g": 0.2
+        },
+        {
+          "alimento_id": "A006",
+          "nome_original": "Azeite de oliva (finalizar após reaquecer)",
+          "quantidade_original": "3 g",
+          "quantidade": 3,
+          "unidade": "g",
+          "medida_caseira": "½ colher de cha",
+          "kcal": 27.0,
+          "carboidratos_g": 0.0,
+          "proteinas_g": 0.0,
+          "gorduras_g": 3.0
+        },
+        {
+          "alimento_id": "A016",
+          "nome_original": "Maçã",
+          "quantidade_original": "200 g",
+          "quantidade": 200,
+          "unidade": "g",
+          "medida_caseira": "1 unidade",
+          "kcal": 124.0,
+          "carboidratos_g": 30.4,
+          "proteinas_g": 0.6,
+          "gorduras_g": 0.0
+        }
+      ],
+      "total_calculado": {
+        "kcal": 570.0,
+        "carboidratos_g": 56.7,
+        "proteinas_g": 37.0,
+        "gorduras_g": 21.8
+      }
+    },
+    {
+      "id": "M09",
+      "dia": "Quarta-feira",
+      "refeicao": "Café da manhã",
+      "titulo": "Panqueca de aveia com requeijão light e morango, iogurte e laranja",
+      "total_documento": {
+        "kcal": 488.0,
+        "carboidratos_g": 58.4,
+        "proteinas_g": 32.4,
+        "gorduras_g": 13.9
+      },
+      "itens": [
+        {
+          "alimento_id": "A017",
+          "nome_original": "Aveia em flocos",
+          "quantidade_original": "35 g",
+          "quantidade": 35,
+          "unidade": "g",
+          "medida_caseira": "3 ½ colheres de sopa",
+          "kcal": 139.0,
+          "carboidratos_g": 23.3,
+          "proteinas_g": 4.9,
+          "gorduras_g": 3.0
+        },
+        {
+          "alimento_id": "A002",
+          "nome_original": "Ovo (peso sem casca)",
+          "quantidade_original": "50 g",
+          "quantidade": 50,
+          "unidade": "g",
+          "medida_caseira": "1 unidade",
+          "kcal": 67.0,
+          "carboidratos_g": 0.3,
+          "proteinas_g": 6.5,
+          "gorduras_g": 4.5
+        },
+        {
+          "alimento_id": "A003",
+          "nome_original": "Clara de ovo",
+          "quantidade_original": "66 g",
+          "quantidade": 66,
+          "unidade": "g",
+          "medida_caseira": "2 unidades",
+          "kcal": 39.0,
+          "carboidratos_g": 0.7,
+          "proteinas_g": 8.8,
+          "gorduras_g": 0.1
+        },
+        {
+          "alimento_id": "A007",
+          "nome_original": "Leite desnatado (massa da panqueca)",
+          "quantidade_original": "50 mL",
+          "quantidade": 50,
+          "unidade": "mL",
+          "medida_caseira": "¼ de copo americano",
+          "kcal": 17.0,
+          "carboidratos_g": 2.5,
+          "proteinas_g": 1.7,
+          "gorduras_g": 0.1
+        },
+        {
+          "alimento_id": "A006",
+          "nome_original": "Azeite (untar a frigideira)",
+          "quantidade_original": "3 g",
+          "quantidade": 3,
+          "unidade": "g",
+          "medida_caseira": "½ colher de cha",
+          "kcal": 27.0,
+          "carboidratos_g": 0.0,
+          "proteinas_g": 0.0,
+          "gorduras_g": 3.0
+        },
+        {
+          "alimento_id": "A032",
+          "nome_original": "Requeijão light",
+          "quantidade_original": "30 g",
+          "quantidade": 30,
+          "unidade": "g",
+          "medida_caseira": "1 colher de sopa cheia",
+          "kcal": 42.0,
+          "carboidratos_g": 1.1,
+          "proteinas_g": 3.8,
+          "gorduras_g": 2.4
+        },
+        {
+          "alimento_id": "A023",
+          "nome_original": "Morango",
+          "quantidade_original": "140 g",
+          "quantidade": 140,
+          "unidade": "g",
+          "medida_caseira": "7 unidades",
+          "kcal": 47.0,
+          "carboidratos_g": 9.5,
+          "proteinas_g": 1.3,
+          "gorduras_g": 0.4
+        },
+        {
+          "alimento_id": "A021",
+          "nome_original": "Laranja",
+          "quantidade_original": "170 g",
+          "quantidade": 170,
+          "unidade": "g",
+          "medida_caseira": "1 unidade",
+          "kcal": 69.0,
+          "carboidratos_g": 15.1,
+          "proteinas_g": 1.7,
+          "gorduras_g": 0.2
+        },
+        {
+          "alimento_id": "A022",
+          "nome_original": "Iogurte natural desnatado",
+          "quantidade_original": "100 g",
+          "quantidade": 100,
+          "unidade": "g",
+          "medida_caseira": "½ copo",
+          "kcal": 41.0,
+          "carboidratos_g": 5.8,
+          "proteinas_g": 3.8,
+          "gorduras_g": 0.3
+        }
+      ],
+      "total_calculado": {
+        "kcal": 488.0,
+        "carboidratos_g": 58.3,
+        "proteinas_g": 32.5,
+        "gorduras_g": 14.0
+      }
+    },
+    {
+      "id": "M10",
+      "dia": "Quarta-feira",
+      "refeicao": "Almoço",
+      "titulo": "Strogonoff leve de frango, arroz integral, lentilha, salada colorida e brócolis",
+      "total_documento": {
+        "kcal": 618.0,
+        "carboidratos_g": 64.6,
+        "proteinas_g": 46.2,
+        "gorduras_g": 19.4
+      },
+      "itens": [
+        {
+          "alimento_id": "A033",
+          "nome_original": "Strogonoff leve de frango",
+          "quantidade_original": "1 porção (222 g)",
+          "quantidade": 222,
+          "unidade": "g",
+          "medida_caseira": "",
+          "kcal": 245.0,
+          "carboidratos_g": 8.2,
+          "proteinas_g": 35.5,
+          "gorduras_g": 7.8
+        },
+        {
+          "alimento_id": "A011",
+          "nome_original": "Arroz integral temperado",
+          "quantidade_original": "140 g",
+          "quantidade": 140,
+          "unidade": "g",
+          "medida_caseira": "5 colheres de sopa cheias",
+          "kcal": 185.0,
+          "carboidratos_g": 37.5,
+          "proteinas_g": 3.6,
+          "gorduras_g": 2.3
+        },
+        {
+          "alimento_id": "A034",
+          "nome_original": "Lentilha refogada com cenoura",
+          "quantidade_original": "60 g",
+          "quantidade": 60,
+          "unidade": "g",
+          "medida_caseira": "4 colheres de sopa",
+          "kcal": 63.0,
+          "carboidratos_g": 10.5,
+          "proteinas_g": 3.8,
+          "gorduras_g": 0.6
+        },
+        {
+          "alimento_id": "A013",
+          "nome_original": "Salada colorida (alface, tomate, cenoura ralada)",
+          "quantidade_original": "130 g",
+          "quantidade": 130,
+          "unidade": "g",
+          "medida_caseira": "Livre",
+          "kcal": 28.0,
+          "carboidratos_g": 4.8,
+          "proteinas_g": 1.6,
+          "gorduras_g": 0.3
+        },
+        {
+          "alimento_id": "A030",
+          "nome_original": "Brócolis cozido no vapor",
+          "quantidade_original": "80 g",
+          "quantidade": 80,
+          "unidade": "g",
+          "medida_caseira": "1 xicara de cha",
+          "kcal": 24.0,
+          "carboidratos_g": 3.5,
+          "proteinas_g": 1.7,
+          "gorduras_g": 0.4
+        },
+        {
+          "alimento_id": "A006",
+          "nome_original": "Azeite de oliva (finalizar após reaquecer)",
+          "quantidade_original": "8 g",
+          "quantidade": 8,
+          "unidade": "g",
+          "medida_caseira": "2 colheres de cha rasas",
+          "kcal": 72.0,
+          "carboidratos_g": 0.0,
+          "proteinas_g": 0.0,
+          "gorduras_g": 8.0
+        }
+      ],
+      "total_calculado": {
+        "kcal": 617.0,
+        "carboidratos_g": 64.5,
+        "proteinas_g": 46.2,
+        "gorduras_g": 19.4
+      }
+    },
+    {
+      "id": "M11",
+      "dia": "Quarta-feira",
+      "refeicao": "Café da tarde / lanche",
+      "titulo": "Mini-sanduíche de queijo e tomate, whey na água e mamão",
+      "total_documento": {
+        "kcal": 325.0,
+        "carboidratos_g": 40.9,
+        "proteinas_g": 31.3,
+        "gorduras_g": 4.0
+      },
+      "itens": [
+        {
+          "alimento_id": "A015",
+          "nome_original": "Whey protein",
+          "quantidade_original": "30 g",
+          "quantidade": 30,
+          "unidade": "g",
+          "medida_caseira": "1 scoop",
+          "kcal": 122.0,
+          "carboidratos_g": 3.0,
+          "proteinas_g": 24.0,
+          "gorduras_g": 1.5
+        },
+        {
+          "alimento_id": "A001",
+          "nome_original": "Pão de forma integral",
+          "quantidade_original": "25 g",
+          "quantidade": 25,
+          "unidade": "g",
+          "medida_caseira": "1 fatia",
+          "kcal": 68.0,
+          "carboidratos_g": 12.5,
+          "proteinas_g": 2.4,
+          "gorduras_g": 0.9
+        },
+        {
+          "alimento_id": "A004",
+          "nome_original": "Queijo",
+          "quantidade_original": "30 g",
+          "quantidade": 30,
+          "unidade": "g",
+          "medida_caseira": "1 fatia",
+          "kcal": 29.0,
+          "carboidratos_g": 1.0,
+          "proteinas_g": 3.3,
+          "gorduras_g": 1.3
+        },
+        {
+          "alimento_id": "A005",
+          "nome_original": "Tomate",
+          "quantidade_original": "50 g",
+          "quantidade": 50,
+          "unidade": "g",
+          "medida_caseira": "2 fatias medias",
+          "kcal": 9.0,
+          "carboidratos_g": 1.6,
+          "proteinas_g": 0.6,
+          "gorduras_g": 0.1
+        },
+        {
+          "alimento_id": "A009",
+          "nome_original": "Mamão papaia",
+          "quantidade_original": "220 g",
+          "quantidade": 220,
+          "unidade": "g",
+          "medida_caseira": "1 unidade",
+          "kcal": 98.0,
+          "carboidratos_g": 22.9,
+          "proteinas_g": 1.1,
+          "gorduras_g": 0.2
+        }
+      ],
+      "total_calculado": {
+        "kcal": 326.0,
+        "carboidratos_g": 41.0,
+        "proteinas_g": 31.4,
+        "gorduras_g": 4.0
+      }
+    },
+    {
+      "id": "M12",
+      "dia": "Quarta-feira",
+      "refeicao": "Jantar",
+      "titulo": "Carne de panela desfiada, arroz integral, feijão, cenoura e vagem, salada de repolho",
+      "total_documento": {
+        "kcal": 575.0,
+        "carboidratos_g": 60.6,
+        "proteinas_g": 42.7,
+        "gorduras_g": 18.0
+      },
+      "itens": [
+        {
+          "alimento_id": "A035",
+          "nome_original": "Carne de panela desfiada com cenoura",
+          "quantidade_original": "1 porção (200 g)",
+          "quantidade": 200,
+          "unidade": "g",
+          "medida_caseira": "1 xicara",
+          "kcal": 257.0,
+          "carboidratos_g": 7.6,
+          "proteinas_g": 34.3,
+          "gorduras_g": 10.0
+        },
+        {
+          "alimento_id": "A011",
+          "nome_original": "Arroz integral temperado",
+          "quantidade_original": "120 g",
+          "quantidade": 120,
+          "unidade": "g",
+          "medida_caseira": "5 colheres de sopa",
+          "kcal": 159.0,
+          "carboidratos_g": 32.2,
+          "proteinas_g": 3.1,
+          "gorduras_g": 2.0
+        },
+        {
+          "alimento_id": "A012",
+          "nome_original": "Feijão carioca temperado",
+          "quantidade_original": "60 g",
+          "quantidade": 60,
+          "unidade": "g",
+          "medida_caseira": "½ concha",
+          "kcal": 52.0,
+          "carboidratos_g": 8.9,
+          "proteinas_g": 2.9,
+          "gorduras_g": 0.6
+        },
+        {
+          "alimento_id": "A019",
+          "nome_original": "Cenoura cozida",
+          "quantidade_original": "50 g",
+          "quantidade": 50,
+          "unidade": "g",
+          "medida_caseira": "2 colheres de sopa",
+          "kcal": 16.0,
+          "carboidratos_g": 3.4,
+          "proteinas_g": 0.4,
+          "gorduras_g": 0.1
+        },
+        {
+          "alimento_id": "A020",
+          "nome_original": "Vagem cozida",
+          "quantidade_original": "40 g",
+          "quantidade": 40,
+          "unidade": "g",
+          "medida_caseira": "2 colheres de sopa",
+          "kcal": 11.0,
+          "carboidratos_g": 2.1,
+          "proteinas_g": 0.4,
+          "gorduras_g": 0.1
+        },
+        {
+          "alimento_id": "A026",
+          "nome_original": "Salada de repolho, tomate e cenoura",
+          "quantidade_original": "150 g",
+          "quantidade": 150,
+          "unidade": "g",
+          "medida_caseira": "Livre",
+          "kcal": 35.0,
+          "carboidratos_g": 6.5,
+          "proteinas_g": 1.6,
+          "gorduras_g": 0.2
+        },
+        {
+          "alimento_id": "A006",
+          "nome_original": "Azeite de oliva (finalizar após reaquecer)",
+          "quantidade_original": "5 g",
+          "quantidade": 5,
+          "unidade": "g",
+          "medida_caseira": "1 colher de cha rasa",
+          "kcal": 45.0,
+          "carboidratos_g": 0.0,
+          "proteinas_g": 0.0,
+          "gorduras_g": 5.0
+        }
+      ],
+      "total_calculado": {
+        "kcal": 575.0,
+        "carboidratos_g": 60.7,
+        "proteinas_g": 42.7,
+        "gorduras_g": 18.0
+      }
+    }
+  ],
+  "alimentos": [
+    {
+      "id": "A001",
+      "nome": "Pão de forma integral",
+      "porcoes_originais": [
+        {
+          "quantidade": 25,
+          "unidade": "g",
+          "medida_caseira": "1 fatia",
+          "kcal": 68.0,
+          "carboidratos_g": 12.5,
+          "proteinas_g": 2.4,
+          "gorduras_g": 0.9
+        }
+      ],
+      "referencia": {
+        "quantidade": 25,
+        "unidade": "g",
+        "medida_caseira": "1 fatia",
+        "kcal": 68.0,
+        "carboidratos_g": 12.5,
+        "proteinas_g": 2.4,
+        "gorduras_g": 0.9
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 272.0,
+        "carboidratos_g": 50.0,
+        "proteinas_g": 9.6,
+        "gorduras_g": 3.6
+      }
+    },
+    {
+      "id": "A002",
+      "nome": "Ovo (peso sem casca)",
+      "porcoes_originais": [
+        {
+          "quantidade": 50,
+          "unidade": "g",
+          "medida_caseira": "1 unidade",
+          "kcal": 67.0,
+          "carboidratos_g": 0.3,
+          "proteinas_g": 6.5,
+          "gorduras_g": 4.5
+        }
+      ],
+      "referencia": {
+        "quantidade": 50,
+        "unidade": "g",
+        "medida_caseira": "1 unidade",
+        "kcal": 67.0,
+        "carboidratos_g": 0.3,
+        "proteinas_g": 6.5,
+        "gorduras_g": 4.5
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 134.0,
+        "carboidratos_g": 0.6,
+        "proteinas_g": 13.0,
+        "gorduras_g": 9.0
+      }
+    },
+    {
+      "id": "A003",
+      "nome": "Clara de ovo",
+      "porcoes_originais": [
+        {
+          "quantidade": 66,
+          "unidade": "g",
+          "medida_caseira": "2 unidades",
+          "kcal": 39.0,
+          "carboidratos_g": 0.7,
+          "proteinas_g": 8.8,
+          "gorduras_g": 0.1
+        }
+      ],
+      "referencia": {
+        "quantidade": 66,
+        "unidade": "g",
+        "medida_caseira": "2 unidades",
+        "kcal": 39.0,
+        "carboidratos_g": 0.7,
+        "proteinas_g": 8.8,
+        "gorduras_g": 0.1
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 59.0909,
+        "carboidratos_g": 1.0606,
+        "proteinas_g": 13.3333,
+        "gorduras_g": 0.1515
+      }
+    },
+    {
+      "id": "A004",
+      "nome": "Queijo",
+      "porcoes_originais": [
+        {
+          "quantidade": 45,
+          "unidade": "g",
+          "medida_caseira": "3 fatias finas",
+          "kcal": 44.0,
+          "carboidratos_g": 1.5,
+          "proteinas_g": 5.0,
+          "gorduras_g": 1.9
+        },
+        {
+          "quantidade": 30,
+          "unidade": "g",
+          "medida_caseira": "1 fatia",
+          "kcal": 29.0,
+          "carboidratos_g": 1.0,
+          "proteinas_g": 3.3,
+          "gorduras_g": 1.3
+        }
+      ],
+      "referencia": {
+        "quantidade": 45,
+        "unidade": "g",
+        "medida_caseira": "3 fatias finas",
+        "kcal": 44.0,
+        "carboidratos_g": 1.5,
+        "proteinas_g": 5.0,
+        "gorduras_g": 1.9
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 97.7778,
+        "carboidratos_g": 3.3333,
+        "proteinas_g": 11.1111,
+        "gorduras_g": 4.2222
+      }
+    },
+    {
+      "id": "A005",
+      "nome": "Tomate",
+      "porcoes_originais": [
+        {
+          "quantidade": 50,
+          "unidade": "g",
+          "medida_caseira": "2 fatias médias",
+          "kcal": 9.0,
+          "carboidratos_g": 1.6,
+          "proteinas_g": 0.6,
+          "gorduras_g": 0.1
+        },
+        {
+          "quantidade": 50,
+          "unidade": "g",
+          "medida_caseira": "2 fatias medias",
+          "kcal": 9.0,
+          "carboidratos_g": 1.6,
+          "proteinas_g": 0.6,
+          "gorduras_g": 0.1
+        }
+      ],
+      "referencia": {
+        "quantidade": 50,
+        "unidade": "g",
+        "medida_caseira": "2 fatias médias",
+        "kcal": 9.0,
+        "carboidratos_g": 1.6,
+        "proteinas_g": 0.6,
+        "gorduras_g": 0.1
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 18.0,
+        "carboidratos_g": 3.2,
+        "proteinas_g": 1.2,
+        "gorduras_g": 0.2
+      }
+    },
+    {
+      "id": "A006",
+      "nome": "Azeite de oliva",
+      "porcoes_originais": [
+        {
+          "quantidade": 3,
+          "unidade": "g",
+          "medida_caseira": "½ colher de cha",
+          "kcal": 27.0,
+          "carboidratos_g": 0.0,
+          "proteinas_g": 0.0,
+          "gorduras_g": 3.0
+        },
+        {
+          "quantidade": 8,
+          "unidade": "g",
+          "medida_caseira": "2 colheres de sopa",
+          "kcal": 72.0,
+          "carboidratos_g": 0.0,
+          "proteinas_g": 0.0,
+          "gorduras_g": 8.0
+        },
+        {
+          "quantidade": 6,
+          "unidade": "g",
+          "medida_caseira": "1 colher de cha",
+          "kcal": 54.0,
+          "carboidratos_g": 0.0,
+          "proteinas_g": 0.0,
+          "gorduras_g": 6.0
+        },
+        {
+          "quantidade": 8,
+          "unidade": "g",
+          "medida_caseira": "2 colheres de cha rasas",
+          "kcal": 72.0,
+          "carboidratos_g": 0.0,
+          "proteinas_g": 0.0,
+          "gorduras_g": 8.0
+        },
+        {
+          "quantidade": 5,
+          "unidade": "g",
+          "medida_caseira": "1 colher de cha rasa",
+          "kcal": 45.0,
+          "carboidratos_g": 0.0,
+          "proteinas_g": 0.0,
+          "gorduras_g": 5.0
+        }
+      ],
+      "referencia": {
+        "quantidade": 8,
+        "unidade": "g",
+        "medida_caseira": "2 colheres de sopa",
+        "kcal": 72.0,
+        "carboidratos_g": 0.0,
+        "proteinas_g": 0.0,
+        "gorduras_g": 8.0
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 900.0,
+        "carboidratos_g": 0.0,
+        "proteinas_g": 0.0,
+        "gorduras_g": 100.0
+      }
+    },
+    {
+      "id": "A007",
+      "nome": "Leite desnatado",
+      "porcoes_originais": [
+        {
+          "quantidade": 150,
+          "unidade": "mL",
+          "medida_caseira": "¾ de copo americano",
+          "kcal": 51.0,
+          "carboidratos_g": 7.4,
+          "proteinas_g": 5.0,
+          "gorduras_g": 0.1
+        },
+        {
+          "quantidade": 100,
+          "unidade": "mL",
+          "medida_caseira": "½ copo americano",
+          "kcal": 34.0,
+          "carboidratos_g": 4.9,
+          "proteinas_g": 3.3,
+          "gorduras_g": 0.1
+        },
+        {
+          "quantidade": 50,
+          "unidade": "mL",
+          "medida_caseira": "¼ de copo americano",
+          "kcal": 17.0,
+          "carboidratos_g": 2.5,
+          "proteinas_g": 1.7,
+          "gorduras_g": 0.1
+        }
+      ],
+      "referencia": {
+        "quantidade": 150,
+        "unidade": "mL",
+        "medida_caseira": "¾ de copo americano",
+        "kcal": 51.0,
+        "carboidratos_g": 7.4,
+        "proteinas_g": 5.0,
+        "gorduras_g": 0.1
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "mL",
+        "kcal": 34.0,
+        "carboidratos_g": 4.9333,
+        "proteinas_g": 3.3333,
+        "gorduras_g": 0.0667
+      }
+    },
+    {
+      "id": "A008",
+      "nome": "Achocolatado em pó",
+      "porcoes_originais": [
+        {
+          "quantidade": 10,
+          "unidade": "g",
+          "medida_caseira": "1 colher de sopa rasa",
+          "kcal": 39.0,
+          "carboidratos_g": 8.5,
+          "proteinas_g": 0.5,
+          "gorduras_g": 0.3
+        }
+      ],
+      "referencia": {
+        "quantidade": 10,
+        "unidade": "g",
+        "medida_caseira": "1 colher de sopa rasa",
+        "kcal": 39.0,
+        "carboidratos_g": 8.5,
+        "proteinas_g": 0.5,
+        "gorduras_g": 0.3
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 390.0,
+        "carboidratos_g": 85.0,
+        "proteinas_g": 5.0,
+        "gorduras_g": 3.0
+      }
+    },
+    {
+      "id": "A009",
+      "nome": "Mamão papaia",
+      "porcoes_originais": [
+        {
+          "quantidade": 250,
+          "unidade": "g",
+          "medida_caseira": "1 unidade pequena",
+          "kcal": 111.0,
+          "carboidratos_g": 26.0,
+          "proteinas_g": 1.2,
+          "gorduras_g": 0.2
+        },
+        {
+          "quantidade": 220,
+          "unidade": "g",
+          "medida_caseira": "1 unidade",
+          "kcal": 98.0,
+          "carboidratos_g": 22.9,
+          "proteinas_g": 1.1,
+          "gorduras_g": 0.2
+        }
+      ],
+      "referencia": {
+        "quantidade": 250,
+        "unidade": "g",
+        "medida_caseira": "1 unidade pequena",
+        "kcal": 111.0,
+        "carboidratos_g": 26.0,
+        "proteinas_g": 1.2,
+        "gorduras_g": 0.2
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 44.4,
+        "carboidratos_g": 10.4,
+        "proteinas_g": 0.48,
+        "gorduras_g": 0.08
+      }
+    },
+    {
+      "id": "A010",
+      "nome": "Frango desfiado ao molho de tomate",
+      "porcoes_originais": [
+        {
+          "quantidade": 200,
+          "unidade": "g",
+          "medida_caseira": "Aprox. 1 xicara",
+          "kcal": 238.0,
+          "carboidratos_g": 7.9,
+          "proteinas_g": 34.2,
+          "gorduras_g": 7.8
+        }
+      ],
+      "referencia": {
+        "quantidade": 200,
+        "unidade": "g",
+        "medida_caseira": "Aprox. 1 xicara",
+        "kcal": 238.0,
+        "carboidratos_g": 7.9,
+        "proteinas_g": 34.2,
+        "gorduras_g": 7.8
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 119.0,
+        "carboidratos_g": 3.95,
+        "proteinas_g": 17.1,
+        "gorduras_g": 3.9
+      }
+    },
+    {
+      "id": "A011",
+      "nome": "Arroz integral temperado",
+      "porcoes_originais": [
+        {
+          "quantidade": 130,
+          "unidade": "g",
+          "medida_caseira": "5 colheres de sopa",
+          "kcal": 172.0,
+          "carboidratos_g": 34.9,
+          "proteinas_g": 3.4,
+          "gorduras_g": 2.1
+        },
+        {
+          "quantidade": 90,
+          "unidade": "g",
+          "medida_caseira": "4 colheres de sopa cheias",
+          "kcal": 119.0,
+          "carboidratos_g": 24.1,
+          "proteinas_g": 2.3,
+          "gorduras_g": 1.5
+        },
+        {
+          "quantidade": 150,
+          "unidade": "g",
+          "medida_caseira": "6 colheres de sopa cheias",
+          "kcal": 199.0,
+          "carboidratos_g": 40.2,
+          "proteinas_g": 3.9,
+          "gorduras_g": 2.5
+        },
+        {
+          "quantidade": 140,
+          "unidade": "g",
+          "medida_caseira": "5 colheres de sopa cheias",
+          "kcal": 185.0,
+          "carboidratos_g": 37.5,
+          "proteinas_g": 3.6,
+          "gorduras_g": 2.3
+        },
+        {
+          "quantidade": 120,
+          "unidade": "g",
+          "medida_caseira": "5 colheres de sopa",
+          "kcal": 159.0,
+          "carboidratos_g": 32.2,
+          "proteinas_g": 3.1,
+          "gorduras_g": 2.0
+        }
+      ],
+      "referencia": {
+        "quantidade": 150,
+        "unidade": "g",
+        "medida_caseira": "6 colheres de sopa cheias",
+        "kcal": 199.0,
+        "carboidratos_g": 40.2,
+        "proteinas_g": 3.9,
+        "gorduras_g": 2.5
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 132.6667,
+        "carboidratos_g": 26.8,
+        "proteinas_g": 2.6,
+        "gorduras_g": 1.6667
+      }
+    },
+    {
+      "id": "A012",
+      "nome": "Feijão carioca temperado",
+      "porcoes_originais": [
+        {
+          "quantidade": 100,
+          "unidade": "g",
+          "medida_caseira": "1 concha",
+          "kcal": 87.0,
+          "carboidratos_g": 14.8,
+          "proteinas_g": 4.8,
+          "gorduras_g": 1.0
+        },
+        {
+          "quantidade": 130,
+          "unidade": "g",
+          "medida_caseira": "1 concha media",
+          "kcal": 113.0,
+          "carboidratos_g": 19.2,
+          "proteinas_g": 6.2,
+          "gorduras_g": 1.3
+        },
+        {
+          "quantidade": 60,
+          "unidade": "g",
+          "medida_caseira": "½ concha",
+          "kcal": 52.0,
+          "carboidratos_g": 8.9,
+          "proteinas_g": 2.9,
+          "gorduras_g": 0.6
+        }
+      ],
+      "referencia": {
+        "quantidade": 130,
+        "unidade": "g",
+        "medida_caseira": "1 concha media",
+        "kcal": 113.0,
+        "carboidratos_g": 19.2,
+        "proteinas_g": 6.2,
+        "gorduras_g": 1.3
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 86.9231,
+        "carboidratos_g": 14.7692,
+        "proteinas_g": 4.7692,
+        "gorduras_g": 1.0
+      }
+    },
+    {
+      "id": "A013",
+      "nome": "Salada colorida (alface, tomate, cenoura ralada)",
+      "porcoes_originais": [
+        {
+          "quantidade": 130,
+          "unidade": "g",
+          "medida_caseira": "Livre",
+          "kcal": 28.0,
+          "carboidratos_g": 4.8,
+          "proteinas_g": 1.6,
+          "gorduras_g": 0.3
+        }
+      ],
+      "referencia": {
+        "quantidade": 130,
+        "unidade": "g",
+        "medida_caseira": "Livre",
+        "kcal": 28.0,
+        "carboidratos_g": 4.8,
+        "proteinas_g": 1.6,
+        "gorduras_g": 0.3
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 21.5385,
+        "carboidratos_g": 3.6923,
+        "proteinas_g": 1.2308,
+        "gorduras_g": 0.2308
+      }
+    },
+    {
+      "id": "A014",
+      "nome": "Brócolis cozido",
+      "porcoes_originais": [
+        {
+          "quantidade": 90,
+          "unidade": "g",
+          "medida_caseira": "1 xicara de cha",
+          "kcal": 27.0,
+          "carboidratos_g": 4.0,
+          "proteinas_g": 1.9,
+          "gorduras_g": 0.5
+        }
+      ],
+      "referencia": {
+        "quantidade": 90,
+        "unidade": "g",
+        "medida_caseira": "1 xicara de cha",
+        "kcal": 27.0,
+        "carboidratos_g": 4.0,
+        "proteinas_g": 1.9,
+        "gorduras_g": 0.5
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 30.0,
+        "carboidratos_g": 4.4444,
+        "proteinas_g": 2.1111,
+        "gorduras_g": 0.5556
+      }
+    },
+    {
+      "id": "A015",
+      "nome": "Whey protein",
+      "porcoes_originais": [
+        {
+          "quantidade": 30,
+          "unidade": "g",
+          "medida_caseira": "1 scoop",
+          "kcal": 122.0,
+          "carboidratos_g": 3.0,
+          "proteinas_g": 24.0,
+          "gorduras_g": 1.5
+        }
+      ],
+      "referencia": {
+        "quantidade": 30,
+        "unidade": "g",
+        "medida_caseira": "1 scoop",
+        "kcal": 122.0,
+        "carboidratos_g": 3.0,
+        "proteinas_g": 24.0,
+        "gorduras_g": 1.5
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 406.6667,
+        "carboidratos_g": 10.0,
+        "proteinas_g": 80.0,
+        "gorduras_g": 5.0
+      }
+    },
+    {
+      "id": "A016",
+      "nome": "Maçã",
+      "porcoes_originais": [
+        {
+          "quantidade": 160,
+          "unidade": "g",
+          "medida_caseira": "1 unidade",
+          "kcal": 99.0,
+          "carboidratos_g": 24.3,
+          "proteinas_g": 0.5,
+          "gorduras_g": 0.0
+        },
+        {
+          "quantidade": 200,
+          "unidade": "g",
+          "medida_caseira": "1 unidade",
+          "kcal": 124.0,
+          "carboidratos_g": 30.4,
+          "proteinas_g": 0.6,
+          "gorduras_g": 0.0
+        }
+      ],
+      "referencia": {
+        "quantidade": 200,
+        "unidade": "g",
+        "medida_caseira": "1 unidade",
+        "kcal": 124.0,
+        "carboidratos_g": 30.4,
+        "proteinas_g": 0.6,
+        "gorduras_g": 0.0
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 62.0,
+        "carboidratos_g": 15.2,
+        "proteinas_g": 0.3,
+        "gorduras_g": 0.0
+      }
+    },
+    {
+      "id": "A017",
+      "nome": "Aveia em flocos",
+      "porcoes_originais": [
+        {
+          "quantidade": 20,
+          "unidade": "g",
+          "medida_caseira": "2 colheres de sopa cheias",
+          "kcal": 80.0,
+          "carboidratos_g": 13.3,
+          "proteinas_g": 2.8,
+          "gorduras_g": 1.7
+        },
+        {
+          "quantidade": 40,
+          "unidade": "g",
+          "medida_caseira": "4 colheres de sopa cheias",
+          "kcal": 159.0,
+          "carboidratos_g": 26.6,
+          "proteinas_g": 5.6,
+          "gorduras_g": 3.4
+        },
+        {
+          "quantidade": 35,
+          "unidade": "g",
+          "medida_caseira": "3 ½ colheres de sopa",
+          "kcal": 139.0,
+          "carboidratos_g": 23.3,
+          "proteinas_g": 4.9,
+          "gorduras_g": 3.0
+        }
+      ],
+      "referencia": {
+        "quantidade": 40,
+        "unidade": "g",
+        "medida_caseira": "4 colheres de sopa cheias",
+        "kcal": 159.0,
+        "carboidratos_g": 26.6,
+        "proteinas_g": 5.6,
+        "gorduras_g": 3.4
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 397.5,
+        "carboidratos_g": 66.5,
+        "proteinas_g": 14.0,
+        "gorduras_g": 8.5
+      }
+    },
+    {
+      "id": "A018",
+      "nome": "Almôndegas de patinho ao molho sugo",
+      "porcoes_originais": [
+        {
+          "quantidade": 229,
+          "unidade": "g",
+          "medida_caseira": "4 unidades",
+          "kcal": 330.0,
+          "carboidratos_g": 14.0,
+          "proteinas_g": 39.2,
+          "gorduras_g": 13.1
+        }
+      ],
+      "referencia": {
+        "quantidade": 229,
+        "unidade": "g",
+        "medida_caseira": "4 unidades",
+        "kcal": 330.0,
+        "carboidratos_g": 14.0,
+        "proteinas_g": 39.2,
+        "gorduras_g": 13.1
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 144.1048,
+        "carboidratos_g": 6.1135,
+        "proteinas_g": 17.1179,
+        "gorduras_g": 5.7205
+      }
+    },
+    {
+      "id": "A019",
+      "nome": "Cenoura cozida",
+      "porcoes_originais": [
+        {
+          "quantidade": 40,
+          "unidade": "g",
+          "medida_caseira": "2 colheres de sopa",
+          "kcal": 13.0,
+          "carboidratos_g": 2.7,
+          "proteinas_g": 0.3,
+          "gorduras_g": 0.1
+        },
+        {
+          "quantidade": 50,
+          "unidade": "g",
+          "medida_caseira": "2 colheres de sopa",
+          "kcal": 16.0,
+          "carboidratos_g": 3.4,
+          "proteinas_g": 0.4,
+          "gorduras_g": 0.1
+        }
+      ],
+      "referencia": {
+        "quantidade": 50,
+        "unidade": "g",
+        "medida_caseira": "2 colheres de sopa",
+        "kcal": 16.0,
+        "carboidratos_g": 3.4,
+        "proteinas_g": 0.4,
+        "gorduras_g": 0.1
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 32.0,
+        "carboidratos_g": 6.8,
+        "proteinas_g": 0.8,
+        "gorduras_g": 0.2
+      }
+    },
+    {
+      "id": "A020",
+      "nome": "Vagem cozida",
+      "porcoes_originais": [
+        {
+          "quantidade": 40,
+          "unidade": "g",
+          "medida_caseira": "2 colheres de sopa",
+          "kcal": 11.0,
+          "carboidratos_g": 2.1,
+          "proteinas_g": 0.4,
+          "gorduras_g": 0.1
+        }
+      ],
+      "referencia": {
+        "quantidade": 40,
+        "unidade": "g",
+        "medida_caseira": "2 colheres de sopa",
+        "kcal": 11.0,
+        "carboidratos_g": 2.1,
+        "proteinas_g": 0.4,
+        "gorduras_g": 0.1
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 27.5,
+        "carboidratos_g": 5.25,
+        "proteinas_g": 1.0,
+        "gorduras_g": 0.25
+      }
+    },
+    {
+      "id": "A021",
+      "nome": "Laranja",
+      "porcoes_originais": [
+        {
+          "quantidade": 80,
+          "unidade": "g",
+          "medida_caseira": "½ unidade",
+          "kcal": 32.0,
+          "carboidratos_g": 7.1,
+          "proteinas_g": 0.8,
+          "gorduras_g": 0.1
+        },
+        {
+          "quantidade": 170,
+          "unidade": "g",
+          "medida_caseira": "1 unidade",
+          "kcal": 69.0,
+          "carboidratos_g": 15.1,
+          "proteinas_g": 1.7,
+          "gorduras_g": 0.2
+        }
+      ],
+      "referencia": {
+        "quantidade": 170,
+        "unidade": "g",
+        "medida_caseira": "1 unidade",
+        "kcal": 69.0,
+        "carboidratos_g": 15.1,
+        "proteinas_g": 1.7,
+        "gorduras_g": 0.2
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 40.5882,
+        "carboidratos_g": 8.8824,
+        "proteinas_g": 1.0,
+        "gorduras_g": 0.1176
+      }
+    },
+    {
+      "id": "A022",
+      "nome": "Iogurte natural desnatado",
+      "porcoes_originais": [
+        {
+          "quantidade": 250,
+          "unidade": "g",
+          "medida_caseira": "1 copo",
+          "kcal": 103.0,
+          "carboidratos_g": 14.5,
+          "proteinas_g": 9.5,
+          "gorduras_g": 0.8
+        },
+        {
+          "quantidade": 210,
+          "unidade": "g",
+          "medida_caseira": "1 copo",
+          "kcal": 86.0,
+          "carboidratos_g": 12.2,
+          "proteinas_g": 8.0,
+          "gorduras_g": 0.6
+        },
+        {
+          "quantidade": 100,
+          "unidade": "g",
+          "medida_caseira": "½ copo",
+          "kcal": 41.0,
+          "carboidratos_g": 5.8,
+          "proteinas_g": 3.8,
+          "gorduras_g": 0.3
+        }
+      ],
+      "referencia": {
+        "quantidade": 250,
+        "unidade": "g",
+        "medida_caseira": "1 copo",
+        "kcal": 103.0,
+        "carboidratos_g": 14.5,
+        "proteinas_g": 9.5,
+        "gorduras_g": 0.8
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 41.2,
+        "carboidratos_g": 5.8,
+        "proteinas_g": 3.8,
+        "gorduras_g": 0.32
+      }
+    },
+    {
+      "id": "A023",
+      "nome": "Morango",
+      "porcoes_originais": [
+        {
+          "quantidade": 190,
+          "unidade": "g",
+          "medida_caseira": "10 unidades",
+          "kcal": 64.0,
+          "carboidratos_g": 12.9,
+          "proteinas_g": 1.7,
+          "gorduras_g": 0.6
+        },
+        {
+          "quantidade": 130,
+          "unidade": "g",
+          "medida_caseira": "7 unidades",
+          "kcal": 44.0,
+          "carboidratos_g": 8.8,
+          "proteinas_g": 1.2,
+          "gorduras_g": 0.4
+        },
+        {
+          "quantidade": 140,
+          "unidade": "g",
+          "medida_caseira": "7 unidades",
+          "kcal": 47.0,
+          "carboidratos_g": 9.5,
+          "proteinas_g": 1.3,
+          "gorduras_g": 0.4
+        }
+      ],
+      "referencia": {
+        "quantidade": 190,
+        "unidade": "g",
+        "medida_caseira": "10 unidades",
+        "kcal": 64.0,
+        "carboidratos_g": 12.9,
+        "proteinas_g": 1.7,
+        "gorduras_g": 0.6
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 33.6842,
+        "carboidratos_g": 6.7895,
+        "proteinas_g": 0.8947,
+        "gorduras_g": 0.3158
+      }
+    },
+    {
+      "id": "A024",
+      "nome": "Ovo cozido",
+      "porcoes_originais": [
+        {
+          "quantidade": 100,
+          "unidade": "g",
+          "medida_caseira": "2 unidades",
+          "kcal": 141.0,
+          "carboidratos_g": 0.6,
+          "proteinas_g": 13.3,
+          "gorduras_g": 9.5
+        }
+      ],
+      "referencia": {
+        "quantidade": 100,
+        "unidade": "g",
+        "medida_caseira": "2 unidades",
+        "kcal": 141.0,
+        "carboidratos_g": 0.6,
+        "proteinas_g": 13.3,
+        "gorduras_g": 9.5
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 141.0,
+        "carboidratos_g": 0.6,
+        "proteinas_g": 13.3,
+        "gorduras_g": 9.5
+      }
+    },
+    {
+      "id": "A025",
+      "nome": "Carne moída com cenoura e tomate",
+      "porcoes_originais": [
+        {
+          "quantidade": 190,
+          "unidade": "g",
+          "medida_caseira": "1 xicara",
+          "kcal": 255.0,
+          "carboidratos_g": 7.2,
+          "proteinas_g": 34.2,
+          "gorduras_g": 10.0
+        }
+      ],
+      "referencia": {
+        "quantidade": 190,
+        "unidade": "g",
+        "medida_caseira": "1 xicara",
+        "kcal": 255.0,
+        "carboidratos_g": 7.2,
+        "proteinas_g": 34.2,
+        "gorduras_g": 10.0
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 134.2105,
+        "carboidratos_g": 3.7895,
+        "proteinas_g": 18.0,
+        "gorduras_g": 5.2632
+      }
+    },
+    {
+      "id": "A026",
+      "nome": "Salada de repolho, tomate e cenoura",
+      "porcoes_originais": [
+        {
+          "quantidade": 150,
+          "unidade": "g",
+          "medida_caseira": "Livre",
+          "kcal": 35.0,
+          "carboidratos_g": 6.5,
+          "proteinas_g": 1.6,
+          "gorduras_g": 0.2
+        }
+      ],
+      "referencia": {
+        "quantidade": 150,
+        "unidade": "g",
+        "medida_caseira": "Livre",
+        "kcal": 35.0,
+        "carboidratos_g": 6.5,
+        "proteinas_g": 1.6,
+        "gorduras_g": 0.2
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 23.3333,
+        "carboidratos_g": 4.3333,
+        "proteinas_g": 1.0667,
+        "gorduras_g": 0.1333
+      }
+    },
+    {
+      "id": "A027",
+      "nome": "Couve-flor cozida no vapor",
+      "porcoes_originais": [
+        {
+          "quantidade": 80,
+          "unidade": "g",
+          "medida_caseira": "1 xicara de cha",
+          "kcal": 18.0,
+          "carboidratos_g": 2.4,
+          "proteinas_g": 1.5,
+          "gorduras_g": 0.2
+        }
+      ],
+      "referencia": {
+        "quantidade": 80,
+        "unidade": "g",
+        "medida_caseira": "1 xicara de cha",
+        "kcal": 18.0,
+        "carboidratos_g": 2.4,
+        "proteinas_g": 1.5,
+        "gorduras_g": 0.2
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 22.5,
+        "carboidratos_g": 3.0,
+        "proteinas_g": 1.875,
+        "gorduras_g": 0.25
+      }
+    },
+    {
+      "id": "A028",
+      "nome": "Lombo suíno ao molho de mostarda e cebola",
+      "porcoes_originais": [
+        {
+          "quantidade": 175,
+          "unidade": "g",
+          "medida_caseira": "",
+          "kcal": 302.0,
+          "carboidratos_g": 4.7,
+          "proteinas_g": 32.7,
+          "gorduras_g": 16.9
+        }
+      ],
+      "referencia": {
+        "quantidade": 175,
+        "unidade": "g",
+        "medida_caseira": "",
+        "kcal": 302.0,
+        "carboidratos_g": 4.7,
+        "proteinas_g": 32.7,
+        "gorduras_g": 16.9
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 172.5714,
+        "carboidratos_g": 2.6857,
+        "proteinas_g": 18.6857,
+        "gorduras_g": 9.6571
+      }
+    },
+    {
+      "id": "A029",
+      "nome": "Batata-doce cozida com azeite e alecrim",
+      "porcoes_originais": [
+        {
+          "quantidade": 80,
+          "unidade": "g",
+          "medida_caseira": "½ unidade",
+          "kcal": 71.0,
+          "carboidratos_g": 14.5,
+          "proteinas_g": 0.5,
+          "gorduras_g": 1.3
+        }
+      ],
+      "referencia": {
+        "quantidade": 80,
+        "unidade": "g",
+        "medida_caseira": "½ unidade",
+        "kcal": 71.0,
+        "carboidratos_g": 14.5,
+        "proteinas_g": 0.5,
+        "gorduras_g": 1.3
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 88.75,
+        "carboidratos_g": 18.125,
+        "proteinas_g": 0.625,
+        "gorduras_g": 1.625
+      }
+    },
+    {
+      "id": "A030",
+      "nome": "Brócolis cozido no vapor",
+      "porcoes_originais": [
+        {
+          "quantidade": 80,
+          "unidade": "g",
+          "medida_caseira": "1 xicara de cha",
+          "kcal": 24.0,
+          "carboidratos_g": 3.5,
+          "proteinas_g": 1.7,
+          "gorduras_g": 0.4
+        }
+      ],
+      "referencia": {
+        "quantidade": 80,
+        "unidade": "g",
+        "medida_caseira": "1 xicara de cha",
+        "kcal": 24.0,
+        "carboidratos_g": 3.5,
+        "proteinas_g": 1.7,
+        "gorduras_g": 0.4
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 30.0,
+        "carboidratos_g": 4.375,
+        "proteinas_g": 2.125,
+        "gorduras_g": 0.5
+      }
+    },
+    {
+      "id": "A031",
+      "nome": "Salada de alface, tomate e cebola",
+      "porcoes_originais": [
+        {
+          "quantidade": 120,
+          "unidade": "g",
+          "medida_caseira": "Livre",
+          "kcal": 22.0,
+          "carboidratos_g": 3.6,
+          "proteinas_g": 1.5,
+          "gorduras_g": 0.2
+        }
+      ],
+      "referencia": {
+        "quantidade": 120,
+        "unidade": "g",
+        "medida_caseira": "Livre",
+        "kcal": 22.0,
+        "carboidratos_g": 3.6,
+        "proteinas_g": 1.5,
+        "gorduras_g": 0.2
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 18.3333,
+        "carboidratos_g": 3.0,
+        "proteinas_g": 1.25,
+        "gorduras_g": 0.1667
+      }
+    },
+    {
+      "id": "A032",
+      "nome": "Requeijão light",
+      "porcoes_originais": [
+        {
+          "quantidade": 30,
+          "unidade": "g",
+          "medida_caseira": "1 colher de sopa cheia",
+          "kcal": 42.0,
+          "carboidratos_g": 1.1,
+          "proteinas_g": 3.8,
+          "gorduras_g": 2.4
+        }
+      ],
+      "referencia": {
+        "quantidade": 30,
+        "unidade": "g",
+        "medida_caseira": "1 colher de sopa cheia",
+        "kcal": 42.0,
+        "carboidratos_g": 1.1,
+        "proteinas_g": 3.8,
+        "gorduras_g": 2.4
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 140.0,
+        "carboidratos_g": 3.6667,
+        "proteinas_g": 12.6667,
+        "gorduras_g": 8.0
+      }
+    },
+    {
+      "id": "A033",
+      "nome": "Strogonoff leve de frango",
+      "porcoes_originais": [
+        {
+          "quantidade": 222,
+          "unidade": "g",
+          "medida_caseira": "",
+          "kcal": 245.0,
+          "carboidratos_g": 8.2,
+          "proteinas_g": 35.5,
+          "gorduras_g": 7.8
+        }
+      ],
+      "referencia": {
+        "quantidade": 222,
+        "unidade": "g",
+        "medida_caseira": "",
+        "kcal": 245.0,
+        "carboidratos_g": 8.2,
+        "proteinas_g": 35.5,
+        "gorduras_g": 7.8
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 110.3604,
+        "carboidratos_g": 3.6937,
+        "proteinas_g": 15.991,
+        "gorduras_g": 3.5135
+      }
+    },
+    {
+      "id": "A034",
+      "nome": "Lentilha refogada com cenoura",
+      "porcoes_originais": [
+        {
+          "quantidade": 60,
+          "unidade": "g",
+          "medida_caseira": "4 colheres de sopa",
+          "kcal": 63.0,
+          "carboidratos_g": 10.5,
+          "proteinas_g": 3.8,
+          "gorduras_g": 0.6
+        }
+      ],
+      "referencia": {
+        "quantidade": 60,
+        "unidade": "g",
+        "medida_caseira": "4 colheres de sopa",
+        "kcal": 63.0,
+        "carboidratos_g": 10.5,
+        "proteinas_g": 3.8,
+        "gorduras_g": 0.6
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 105.0,
+        "carboidratos_g": 17.5,
+        "proteinas_g": 6.3333,
+        "gorduras_g": 1.0
+      }
+    },
+    {
+      "id": "A035",
+      "nome": "Carne de panela desfiada com cenoura",
+      "porcoes_originais": [
+        {
+          "quantidade": 200,
+          "unidade": "g",
+          "medida_caseira": "1 xicara",
+          "kcal": 257.0,
+          "carboidratos_g": 7.6,
+          "proteinas_g": 34.3,
+          "gorduras_g": 10.0
+        }
+      ],
+      "referencia": {
+        "quantidade": 200,
+        "unidade": "g",
+        "medida_caseira": "1 xicara",
+        "kcal": 257.0,
+        "carboidratos_g": 7.6,
+        "proteinas_g": 34.3,
+        "gorduras_g": 10.0
+      },
+      "por_100": {
+        "quantidade": 100,
+        "unidade": "g",
+        "kcal": 128.5,
+        "carboidratos_g": 3.8,
+        "proteinas_g": 17.15,
+        "gorduras_g": 5.0
+      }
+    }
+  ],
+  "notas": [
+    "Totais originais preservados; consumo calculado pelos itens.",
+    "Por 100 g ou mL calculado proporcionalmente a partir da maior porção original; valores aproximados.",
+    "Porções originais têm prioridade quando correspondem ao registro.",
+    "Preparações e formas de cozimento distintas mantidas separadas; azeite e leite consolidados."
+  ]
+}
