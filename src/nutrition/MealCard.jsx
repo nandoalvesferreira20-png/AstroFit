@@ -2,7 +2,7 @@
 import {fmt,sum} from "../services/nutrition";
 
 export default function MealCard({type,meal,log,scheduled,onDetails,onRegister}) {
-  const status = log ? log.origin === "Substituída" ? "Substituída" : log.origin === "Cardápio" ? "Registrada" : "Registrada com ajustes" : "Pendente";
+  const status = log ? log.origin === "Substituída" ? "Substituída" : ["Cardápio","Cardápio personalizado"].includes(log.origin) ? "Registrada" : "Registrada com ajustes" : "Pendente";
   return <article className="panel meal-card">
     {meal ? <>
       <button className="row-link" type="button" onClick={onDetails} aria-label={"Detalhes de " + meal.name}>

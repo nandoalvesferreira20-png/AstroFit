@@ -3,7 +3,8 @@ import { useState } from "react";
 import MealCard from "./MealCard";
 import Sheet from "./Sheet";
 import {registerConsumption} from "./logActions";
-import { addLog, daily, fmt, goals, id, kinds, nutrients, plannedFor, plannedLog, shift, sum, time, unit } from "../services/nutrition";
+import { addLog, daily, fmt, goals, id, kinds, matchesPlannedLog, nutrients, plannedFor, plannedLog, shift, sum, time, unit } from "../services/nutrition";
+import { customDay, customMealsFor } from "../services/customPlans";
 export function Totals({values}) {
   return <div className="totals">{Object.entries(nutrients).map(([key, label]) => <span key={key} className={key}>{label} <strong>{fmt(values[key])} {unit(key)}</strong></span>)}</div>;
 }
@@ -14,10 +15,15 @@ function Meter({label, value, goal, type, suffix}) {
     <div className="split muted"><span>{fmt(value)} / {fmt(goal)} {suffix}</span><span>{value > goal ? "+" : "Restam "}{fmt(Math.abs(goal-value))} {suffix}</span></div></div>;
 }
 export function Dashboard({data,date,commit,navigate,openQuick}) {
+  const [source,setSource] = useState({});
   const {logs,total,ml}=daily(data,date);
   const targets=goals(data.settings);
   const remaining=targets.calories-total.calories;
-  const meals=plannedFor(data,date);
+  const hasCustom = customDay(data,date)!==undefined;
+  const useCustom = hasCustom && source[date]!=="original";
+  const meals = useCustom ? customMealsFor(data,date) : plannedFor(data,date);
+  const cards = kinds.slice(0,4).map(type=>[type,meals.find(meal=>meal.type===type && (!useCustom || meal.main))]);
+  if (useCustom) cards.push(...meals.filter(meal=>!meal.main).map(meal=>[meal.type,meal]));
   const quickWater=data.settings.shortcuts[0];
   return <div className="stack">
     <section className="panel daily-summary" aria-label="Resumo nutricional">
@@ -38,10 +44,13 @@ export function Dashboard({data,date,commit,navigate,openQuick}) {
         current=>({...current,waterRecords:current.waterRecords.filter(entry=>entry.id!==recordId)}));}}>+ {fmt(quickWater)} ml</button>
     </section>
     <div className="split"><h2>Refeições do dia</h2><button className="primary" onClick={()=>openQuick()}>Adicionar consumo</button></div>
-    <div className="dashboard-grid">{kinds.slice(0,4).map(type=>{
-      const meal=meals.find(entry=>entry.type===type);
-      const log=logs.find(entry=>meal && entry.planMealId===meal.id && entry.type===type);
-      return <MealCard key={type} {...{type,meal,log}} scheduled={data.settings.times[type]}
+    {hasCustom && <label>Planejamento ativo<select aria-label="Planejamento ativo" value={useCustom ? "custom" : "original"}
+      onChange={event=>setSource({...source,[date]:event.target.value})}>
+      <option value="custom">Cardápio personalizado</option><option value="original">Cardápio original</option>
+    </select></label>}
+    <div className="dashboard-grid">{cards.map(([type,meal])=>{
+      const log=logs.find(entry=>matchesPlannedLog(data,entry,date,type,meal?.id));
+      return <MealCard key={meal?.id ?? type} {...{type,meal,log}} scheduled={data.settings.times[type]}
         onDetails={()=>navigate("menu",meal.id)} onRegister={()=>registerConsumption(commit,plannedLog(meal,date))}/>;
     })}</div>
   </div>;

@@ -3,7 +3,8 @@ import { useEffect, useState } from "react";
 import { getAppData, saveAppData } from "./services/storage";
 import { migrate, shift, time, today } from "./services/nutrition";
 import { Dashboard, Journal, Water, Evolution } from "./nutrition/Tracking";
-import { Builder, Foods, Guidelines, Menu, QuickFood } from "./nutrition/Meals";
+import { Builder, Foods, Guidelines, QuickFood } from "./nutrition/Meals";
+import { MenuPage } from "./nutrition/CustomMenu";
 import { Shopping } from "./nutrition/Shopping";
 import Sheet from "./nutrition/Sheet";
 import Notice from "./nutrition/Notice";
@@ -95,7 +96,7 @@ export default function App() {
   const renderNav = (list) => list.map(([label, key]) =>
     <button key={key} className={key === page ? "selected" : ""} aria-current={key === page ? "page" : undefined} onClick={() => key === "builder" ? build() : navigate(key)}><Icon name={key}/><span>{label}</span></button>);
   const screens = {
-    home: <Dashboard {...common}/>, menu: <Menu {...common} focusedMeal={focusedMeal}/>, journal: <Journal {...common}/>,
+    home: <Dashboard {...common}/>, menu: <MenuPage key={focusedMeal ?? "menu"} {...common} focusedMeal={focusedMeal}/>, journal: <Journal {...common}/>,
     shopping: <Shopping {...common}/>, batches: <Shopping {...common} initialTab="batches"/>, guidelines: <Guidelines data={data}/>, water: <Water {...common}/>, foods: <Foods {...common}/>, builder: <Builder key={draftKey} {...common} draft={draft}/>,
     evolution: <Evolution {...common}/>, settings: <Settings key={focusedMeal ?? "base"} {...common} focusSection={focusedMeal}/>, training: <Treinos/>,
   };

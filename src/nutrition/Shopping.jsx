@@ -33,10 +33,11 @@ function PlanSelection({data,modeType,onCreate}) {
   const [end,setEnd]=useState(anchor);
   const [days,setDays]=useState([0,1,2,3,4,5,6]);
   const [settings,setSettings]=useState({});
+  const [source,setSource]=useState("original");
   let period,error;
   try {period=selectionPeriod({mode,anchor,start,end,days});} catch(problem) {error=problem.message;}
   const batches=modeType==="batches";
-  const choices=period ? planningMeals(data,period,batches) : [];
+  const choices=period ? planningMeals(data,period,batches,source) : [];
   const chosen=choices.filter(choice=>settings[choice.key]?.included!==false);
   const ready=chosen.length>0 && chosen.every(choice=>countValue(settings[choice.key]?.count ?? 1));
   function change(key,values) {setSettings(current=>({...current,[key]:{...current[key],...values}}));}
@@ -44,10 +45,13 @@ function PlanSelection({data,modeType,onCreate}) {
     <form className="stack" onSubmit={event=>{
       event.preventDefault();
       const name=new FormData(event.currentTarget).get("name").trim();
-      if(ready && name) onCreate(name,period,chosen.map(choice=>({...choice,count:Number(settings[choice.key]?.count ?? 1)})));
+      if(ready && name) onCreate(name,{...period,source},chosen.map(choice=>({...choice,count:Number(settings[choice.key]?.count ?? 1)})));
     }}>
       <div className="form-grid">
-        <label>Período<select value={mode} onChange={event=>setMode(event.target.value)}>{Object.entries(modes).map(([value,label])=><option value={value} key={value}>{label}</option>)}</select></label>
+        <label>Origem do planejamento<select aria-label="Origem do planejamento" value={source} onChange={event=>{setSource(event.target.value);setSettings({});}}>
+          <option value="original">Cardápio original</option><option value="custom">Cardápio personalizado</option>
+        </select></label>
+        <label>Período<select aria-label="Período" value={mode} onChange={event=>setMode(event.target.value)}>{Object.entries(modes).map(([value,label])=><option value={value} key={value}>{label}</option>)}</select></label>
         {mode==="custom" && <><label>De<input type="date" value={start} onChange={event=>setStart(event.target.value)}/></label><label>Até<input type="date" min={start} value={end} onChange={event=>setEnd(event.target.value)}/></label></>}
         <label>Nome {batches ? "do preparo" : "da lista"}<input name="name" required defaultValue={batches ? "Marmitas da semana" : "Compras da semana"}/></label>
       </div>

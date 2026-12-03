@@ -1,5 +1,6 @@
 
-import { activePlan, fmt, id, shift, sum, weekday } from "./nutrition.js";
+import { fmt, id, plannedFor, shift, sum, weekday } from "./nutrition.js";
+import { customMealsFor } from "./customPlans.js";
 import { csvCell } from "./planImport.js";
 import { shoppingCategories } from "./shoppingStorage.js";
 
@@ -26,9 +27,8 @@ export function selectionPeriod({mode,anchor,start,end,days}) {
   if (!dates.length) throw new Error("Selecione ao menos um dia da semana.");
   return { dates,label:mode === "days" ? dates.map(dateLabel).join(", ") : dateLabel(from)+" a "+dateLabel(through) };
 }
-export function planningMeals(data, period, onlyBatch = false) {
-  const plan = activePlan(data);
-  return period.dates.flatMap(date => (plan?.days?.[weekday(date)] ?? [])
+export function planningMeals(data, period, onlyBatch = false, source = "original") {
+  return period.dates.flatMap(date => (source==="custom" ? customMealsFor(data,date) : plannedFor(data,date))
     .filter(meal => !onlyBatch || ["Almoço","Jantar"].includes(meal.type))
     .map(meal => ({date,meal,key:JSON.stringify([date,meal.id])})));
 }

@@ -81,9 +81,19 @@ O CSV aceita vírgula ou ponto e vírgula como delimitador. Use UTF-8 e preserve
 - **Compras** abre no checklist. Os detalhes ficam no item, o orçamento e o histórico em **Opções da lista**, e estoque, rendimentos e receitas em **Opções de compras**.
 - No celular, **Mais** reúne as telas complementares, incluindo **Marmitas** e **Orientações da nutri**. As ferramentas de importação, exportação e backup ficam em seções expansíveis de **Configurações**.
 
+## Meu Cardápio
+
+- Abra **Cardápio → Meu cardápio** e selecione a data. Adicione ou substitua refeições em um toque. No desktop, expanda a biblioteca para arrastar uma refeição até o horário correspondente. A busca e os filtros incluem todas as versões importadas e as refeições salvas no montador.
+- Abra uma refeição planejada para ajustar ingredientes e porções, adicionar complementos ou fixá-la para as sugestões. Os totais personalizados somam os snapshots dos ingredientes e dos complementos. Os totais declarados continuam disponíveis no cardápio original.
+- No modo **Semanal**, consulte o preenchimento dos sete dias e escolha um dia para editar. Em **Gerenciar planejamento**, copie dias, duplique semanas, importe os dias disponíveis do cardápio original ou limpe a data. Em **Modelos**, salve, aplique, edite, duplique ou exclua um dia ou uma semana reutilizável.
+- **Sugerir meu cardápio** compara combinações com as metas configuradas de energia e macronutrientes. As refeições fixadas e os extras entram no cálculo. Alimentos disponíveis e restrições são opcionais e comparados por termos aos nomes cadastrados. A busca usa todas as combinações em bibliotecas menores e limita as combinações parciais quando o espaço de busca é grande. A tela mostra até três resultados e suas diferenças para as metas.
+- **Início** usa o plano personalizado da data quando existe e permite alternar para o original. Use **Registrar** para lançar o consumo no diário. Em **Compras** e **Marmitas**, escolha a origem ao gerar um planejamento.
+
+O AstroFit guarda dias personalizados, favoritos e modelos na chave `fitness-app`. A biblioteca é reconstruída a partir dos cardápios e das refeições salvas. O backup JSON inclui os novos dados e a restauração também aceita backups anteriores.
+
 ## Lista de compras e marmitas
 
-Abra **Compras** no menu. Gere uma lista a partir do cardápio ativo ou crie uma lista manual. O gerador aceita hoje, amanhã, dias específicos da semana atual, semana completa e um período personalizado de até 366 dias. Marque as refeições desejadas e informe de 1 a 99 repetições por refeição. Dias sem refeições ficam fora dos cálculos.
+Abra **Compras** no menu. Gere uma lista pelo cardápio original ativo ou pelo personalizado, ou crie uma lista manual. O gerador aceita hoje, amanhã, dias específicos da semana atual, semana completa e um período personalizado de até 366 dias. Marque as refeições desejadas e informe de 1 a 99 repetições por refeição. Dias sem refeições ficam fora dos cálculos. A mesma seleção de origem está disponível em **Marmitas**.
 
 - **Consumo e compra.** A quantidade prevista é agrupada pelo identificador do alimento e pela unidade. Cadastre quanto uma quantidade comprada rende ou os ingredientes e o rendimento final de uma receita. A lista sinaliza a quantidade de compra quando falta essa referência. Receitas usam os ingredientes informados diretamente, sem expansão recursiva.
 - **Tenho em casa.** A lista abate primeiro o estoque preparado. Depois de aplicar os rendimentos, o estoque de compra é compartilhado entre os itens de mesmo alimento, unidade e estado. O saldo cadastrado é atualizado manualmente. Gerar uma lista ou marcar uma compra não altera o estoque.

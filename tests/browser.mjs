@@ -246,6 +246,109 @@ try {
     console.log("Edge " + width + " px: navegação e layout verificados");
     await page.close();
   }
+  for (const width of [390,1440]) {
+    const page = await browser.newPage({viewport:{width,height:900},hasTouch:width===390});
+    const errors = [];
+    page.on("pageerror",error=>errors.push(error.message));
+    const button = (name,scope=page) => scope.getByRole("button",{name,exact:true});
+    const dialog = page.getByRole("dialog");
+    const local = () => page.evaluate(()=>JSON.parse(localStorage.getItem("fitness-app")));
+    const date = page.getByLabel("Data selecionada");
+    const breakfast = page.getByRole("region",{name:"Café da manhã",exact:true});
+    const lunch = page.getByRole("region",{name:"Almoço",exact:true});
+    const thursday = "2026-12-03";
+    await page.goto(url);
+    await date.fill(thursday);
+    await button("Cardápio").filter({visible:true}).click();
+    await button("Meu cardápio").click();
+    if (width===390) {
+      await button("Selecionar Café da manhã").tap();
+      assert.equal(await dialog.evaluate(element=>Math.abs(element.getBoundingClientRect().bottom-innerHeight)<1),true);
+      await dialog.getByRole("button",{name:/^Selecionar Omelete/}).tap();
+    } else {
+      await page.getByText("Biblioteca de refeições",{exact:true}).filter({visible:true}).click();
+      const card = page.locator("[draggable=true]").filter({has:page.getByRole("button",{name:/^Selecionar Omelete/})});
+      await card.dragTo(breakfast);
+    }
+    await breakfast.getByRole("button",{name:/Omelete/}).waitFor();
+    await button("Substituir Café da manhã").click();
+    await dialog.getByRole("button",{name:/^Selecionar Panqueca/}).click();
+    await breakfast.getByRole("button",{name:/Panqueca/}).waitFor();
+    await button("Selecionar Almoço").click();
+    await dialog.getByRole("button",{name:/^Selecionar Strogonoff/}).click();
+    await lunch.getByRole("button",{name:/Strogonoff/}).click();
+    await button("Fixar para sugestões",dialog).click();
+    const ingredient = dialog.getByRole("spinbutton",{name:/Quantidade de /}).first();
+    await ingredient.fill("123");
+    await button("Fechar",dialog).click();
+    await button("Sugerir meu cardápio").click();
+    await button("Calcular combinações",dialog).click();
+    await button("Aplicar combinação 1",dialog).click();
+    const planned = await local();
+    assert.equal(planned.customMealPlanDays[thursday].length,4);
+    assert.equal(planned.customMealPlanDays[thursday].find(meal=>meal.type==="Almoço").items[0].quantity,123);
+    assert.equal(planned.logs.length,0);
+    await button("Semanal").click();
+    assert.equal(await page.locator(".custom-week button").count(),7);
+    await button("Gerenciar planejamento").click();
+    await dialog.getByLabel("Data de destino").fill("2026-12-04");
+    await button("Copiar dia",dialog).click();
+    await button("Modelos").click();
+    await dialog.getByLabel("Nome do modelo").fill("Semana de teste");
+    await button("Salvar modelo",dialog).click();
+    await dialog.getByLabel("Modelo",{exact:true}).selectOption({label:"Semana de teste"});
+    await button("Duplicar modelo",dialog).click();
+    await button("Fechar",dialog).click();
+    const saved = await local();
+    assert.deepEqual(saved.customMealPlanDays["2026-12-04"],saved.customMealPlanDays[thursday]);
+    assert.equal(saved.mealPlanTemplates.length,2);
+    if (width===390) {
+      await button("Gerenciar planejamento").click();
+      await dialog.getByLabel("Data de destino").fill("2026-12-10");
+      await button("Duplicar semana",dialog).click();
+      assert.deepEqual((await local()).customMealPlanDays["2026-12-10"],saved.customMealPlanDays[thursday]);
+      await date.fill("2026-12-17");
+      await button("Modelos").click();
+      await dialog.getByLabel("Modelo",{exact:true}).selectOption({label:"Semana de teste"});
+      await button("Aplicar modelo",dialog).click();
+      assert.deepEqual((await local()).customMealPlanDays["2026-12-17"],saved.customMealPlanDays[thursday]);
+    }
+    await page.reload();
+    await date.fill(thursday);
+    await page.locator(".dashboard-grid").getByRole("button",{name:/Detalhes de Strogonoff/}).waitFor();
+    const lunchCard = page.locator(".dashboard-grid article").filter({has:page.getByRole("button",{name:/Detalhes de Strogonoff/})});
+    await button("Registrar",lunchCard).click();
+    assert.equal((await local()).logs[0].items[0].quantity,123);
+    await page.getByLabel("Planejamento ativo").selectOption("original");
+    await page.getByText("Sem planejamento",{exact:true}).first().waitFor();
+    await button("Diário").filter({visible:true}).click();
+    await page.getByText(/Strogonoff/).first().waitFor();
+    await button("Compras").filter({visible:true}).click();
+    await page.getByText("Gerar lista pelo cardápio",{exact:true}).click();
+    await page.getByLabel("Origem do planejamento").selectOption("custom");
+    await page.getByLabel("Período",{exact:true}).selectOption("custom");
+    await page.getByLabel("Até",{exact:true}).fill(thursday);
+    await page.getByLabel("De",{exact:true}).fill(thursday);
+    await button("Gerar lista").click();
+    assert.equal((await local()).shopping.lists[0].period.source,"custom");
+    if (width===390) {
+      await button("Mais").click();
+      await button("Marmitas",dialog).click();
+      await page.getByText("Planejar marmitas",{exact:true}).click();
+      await page.getByLabel("Origem do planejamento").selectOption("custom");
+      await page.getByLabel("Período",{exact:true}).selectOption("custom");
+      await page.getByLabel("Até",{exact:true}).fill(thursday);
+      await page.getByLabel("De",{exact:true}).fill(thursday);
+      await button("Salvar planejamento").click();
+      const batch = (await local()).shopping.batches[0];
+      assert.equal(batch.period.source,"custom");
+      assert.equal(batch.meals.length,2);
+    }
+    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+    assert.deepEqual(errors,[]);
+    console.log("Edge " + width + " px: Meu Cardápio verificado");
+    await page.close();
+  }
 } finally {
   await browser?.close();
   server.close();

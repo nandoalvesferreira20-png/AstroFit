@@ -1,0 +1,42 @@
+.custom-slots {
+  display:grid;
+  gap:.7rem;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+}
+.custom-board {display:grid;gap:.7rem;}
+.custom-slot {display:grid;align-content:start;gap:.45rem;padding:.7rem;}
+.custom-slot > button:last-child {justify-self:start;}
+.custom-slot h3,.custom-board h3 {margin:0;}
+.custom-menu [data-drop="true"] {outline:2px dashed var(--green);outline-offset:-3px;}
+.custom-library {display:grid;gap:.5rem;}
+.custom-library-row {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.45rem;align-items:start;}
+.custom-library-row small,.custom-slot small,.custom-board .row-link small {display:block;color:var(--muted);}
+.custom-library [draggable="true"] {cursor:grab;}
+.custom-library [draggable="true"]:active {cursor:grabbing;}
+.custom-filters {display:flex;flex-wrap:wrap;gap:.5rem;align-items:end;}
+.custom-filters > label {min-width:0;}
+.custom-filters > label:first-child {flex:1 1 10rem;}
+.custom-check {display:flex;gap:.4rem;align-items:center;}
+.custom-check input {min-height:auto;}
+.custom-week {display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:.4rem;}
+.custom-week > button {display:grid;align-content:start;gap:.35rem;text-align:left;min-width:0;padding:.55rem;overflow-wrap:anywhere;}
+.custom-week > button strong span,.custom-week-meals small {display:block;}
+.custom-week-meals {display:grid;gap:.25rem;color:var(--muted);}
+.custom-summary .daily-macros {margin-top:.55rem;}
+.nutrition-app :is(.custom-menu,.custom-library,.custom-library-row, [aria-label="Cardápios"]) button[aria-pressed="true"] {
+  border-color:var(--green);
+  background:var(--soft);
+}
+.custom-desktop-library[open] > summary {margin-bottom:.65rem;}
+.custom-desktop-library .custom-library {grid-template-columns:repeat(2,minmax(0,1fr));max-height:22rem;overflow:auto;}
+.nutrition-app .custom-mobile-library {display:none;}
+@media (max-width:800px) {
+  .custom-slots {grid-template-columns:1fr;}
+  .custom-slot {grid-template-columns:minmax(0,1fr) auto;}
+  .custom-slot h3 {grid-column:1/-1;}
+  .custom-slot > button:last-child {align-self:center;justify-self:end;}
+  .custom-week {display:flex;overflow-x:auto;padding-bottom:.35rem;}
+  .custom-week > button {flex:0 0 auto;}
+  .custom-week-meals,.custom-desktop-library {display:none;}
+  .nutrition-app .custom-mobile-library {display:inline-flex;}
+}

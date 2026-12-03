@@ -1,6 +1,6 @@
 
 import {useState} from "react";
-import {activePlan, categories, daily, difference, fmt, foodItem, goals, id, kinds, nutrients, per100, plannedFor, plannedLog, resize, shift, suggestions, sum, time, unit, validFood, weekday, weekdays} from "../services/nutrition";
+import {activePlan, categories, daily, difference, fmt, foodItem, goals, id, kinds, matchesPlannedLog, nutrients, per100, plannedFor, plannedLog, resize, shift, suggestions, sum, time, unit, validFood, weekday, weekdays} from "../services/nutrition";
 import {Totals} from "./Tracking";
 import Sheet from "./Sheet";
 import MealCard from "./MealCard";
@@ -143,7 +143,7 @@ function MealDetails({meal,data,date,commit,build,onClose}) {
   const [otherDate,setOtherDate]=useState(date);
   const [replacement,setReplacement]=useState("");
   const saved=data.savedMeals.some(entry=>entry.sourceMealId===meal.id);
-  const log=data.logs.find(entry=>entry.date===date && entry.planMealId===meal.id && entry.type===meal.type);
+  const log=data.logs.find(entry=>matchesPlannedLog(data,entry,date,meal.type,meal.id));
   const options=plannedFor(data,otherDate);
   const destination=options.find(entry=>entry.id===replacement);
   const original=meal.original ?? sum(meal.items);
@@ -192,7 +192,8 @@ export function Menu({data,date,setDate,commit,build,focusedMeal}) {
       {totals && <details><summary>Fechamento do dia</summary><Totals values={totals.original}/>{totals.computed && <><p>Soma dos ingredientes</p><Totals values={totals.computed}/><p>Diferença em relação ao total original</p><Totals values={totals.delta}/>{totals.declaredMeals && <><p>Soma dos totais declarados das refeições</p><Totals values={totals.declaredMeals}/></>}</>}</details>}
     </section>
     <div className="dashboard-grid">{slots.map(([type,meal])=>{
-      const log=data.logs.find(entry=>meal && entry.date===date && (entry.planMealId===meal.id || entry.sourceMealId===meal.id) && entry.type===type);
+      const log=data.logs.find(entry=>meal && (matchesPlannedLog(data,entry,date,type,meal.id) ||
+        (entry.date===date && entry.sourceMealId===meal.id && entry.type===type)));
       return <MealCard key={meal?.id ?? type} {...{type,meal,log}} onDetails={()=>setDetails(meal.id)} onRegister={()=>registerConsumption(commit,plannedLog(meal,date))}/>;
     })}</div>
     {active && <MealDetails key={active.id} meal={active} {...{data,date,commit,build}} onClose={()=>setDetails(null)}/>}

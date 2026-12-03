@@ -50,8 +50,9 @@ export function resize(item, quantity) {
     ...scaled(base, quantity) };
 }
 export function migrate(data) {
-  if (data.nutritionVersion === 1) return withShopping(data);
-  return withShopping({...data, nutritionVersion: 1, settings: {...defaults, ...data.settings},
+  const planning = {customMealPlanDays:{}, mealFavorites:{}, mealPlanTemplates:[], ...data};
+  if (data.nutritionVersion === 1) return withShopping(planning);
+  return withShopping({...planning, nutritionVersion: 1, settings: {...defaults, ...data.settings},
     plans: [], savedMeals: [], guidelines: [], weightLogs: [],
     logs: (data.meals ?? []).map(meal => {
       const food = (data.foods ?? []).find(entry => entry.id === meal.foodId);
@@ -70,13 +71,24 @@ export function daily(data, date) {
 }
 export function plannedLog(meal, date, destination = meal) {
   return { id: id(), date, time: time(), type: destination.type, name: meal.name, items: meal.items,
-    origin: meal.id === destination.id ? "Cardápio" : "Substituída", planMealId: destination.id,
+    origin: destination.id.startsWith("custom-") ? "Cardápio personalizado" : meal.id === destination.id ? "Cardápio" : "Substituída", planMealId: destination.id,
     planned: destination.original ?? sum(destination.items), createdAt: new Date().toISOString() };
+}
+export function matchesPlannedLog(data, log, date, type, planMealId) {
+  if (log.date !== date || log.type !== type || !planMealId || !log.planMealId) return false;
+  if (log.planMealId === planMealId) return true;
+  const index = kinds.slice(0,4).indexOf(type);
+  if (index < 0) return false;
+  const customId = "custom-slot:" + index;
+  const originalId = plannedFor(data,date).find(meal => meal.type === type)?.id;
+  return (planMealId === customId && log.planMealId === originalId) ||
+    (log.planMealId === customId && planMealId === originalId);
 }
 export function addLog(data, entry) {
   if (!entry.items.length || !entry.items.every(item => positive(item.quantity) && hasMetrics(item))) throw new Error("Adicione alimentos com quantidades válidas.");
   const duplicate = data.logs.some(log => log.id === entry.id || (
-    (entry.planMealId || entry.sourceMealId) && log.date === entry.date && ((entry.planMealId && log.planMealId === entry.planMealId) || (entry.sourceMealId && log.sourceMealId === entry.sourceMealId)) && log.type === entry.type
+    matchesPlannedLog(data,log,entry.date,entry.type,entry.planMealId) ||
+    (entry.sourceMealId && log.sourceMealId === entry.sourceMealId && log.date === entry.date && log.type === entry.type)
   ));
   if (duplicate) throw new Error("Esta refeição já foi registrada. Você pode ajustá-la no diário.");
   return {...data, logs: [...data.logs, structuredClone(entry)]};
@@ -95,6 +107,19 @@ export function validateBackup(value) {
   const validDate = entry => typeof entry.date === "string" && /^\d{4}-\d{2}-\d{2}$/.test(entry.date) &&
     Number.isFinite(Date.parse(entry.date)) && new Date(entry.date).toISOString().slice(0, 10) === entry.date;
   const validPlan = plan => plan.days && Object.entries(plan.days).every(([day, meals]) => /^[0-6]$/.test(day) && unique(meals) && meals.every(meal => validItems(meal.items)));
+  const object = entry => entry && typeof entry === "object" && !Array.isArray(entry);
+  const validCustomDay = meals => unique(meals) && meals.every(meal => typeof meal.name === "string" &&
+    typeof meal.type === "string" && typeof meal.libraryId === "string" && typeof meal.pinned === "boolean" &&
+    typeof meal.main === "boolean" && (meal.main ? kinds.slice(0,4).includes(meal.type) &&
+      meal.id === "custom-slot:" + kinds.indexOf(meal.type) : meal.id.startsWith("custom-extra:")) &&
+    validItems(meal.items) && validItems(meal.complements) && meal.items.length + meal.complements.length > 0);
+  const validCustomPlans = plans => object(plans) &&
+    Object.entries(plans).every(([date,meals]) => validDate({date}) && validCustomDay(meals));
+  const validTemplates = templates => unique(templates) && templates.every(template =>
+    typeof template.name === "string" && !!template.name.trim() && Number.isFinite(Date.parse(template.createdAt)) &&
+    ["day","week"].includes(template.mode) && Array.isArray(template.days) &&
+    template.days.length === (template.mode === "day" ? 1 : 7) &&
+    template.days.every(day => day === null || validCustomDay(day)));
   if (value?.format !== "astrofit-backup" || data?.nutritionVersion !== 1 || !data.settings ||
     !Object.keys(defaults).filter(key => typeof defaults[key] === "number").every(key => positive(data.settings[key])) ||
     !Array.isArray(data.settings.shortcuts) || !data.settings.shortcuts.length || !data.settings.shortcuts.every(positive) ||
@@ -104,10 +129,14 @@ export function validateBackup(value) {
     !data.foods.every(validFood) || !data.plans.every(validPlan) || !data.savedMeals.every(entry => validItems(entry.items)) ||
     !data.logs.every(entry => validDate(entry) && validItems(entry.items)) ||
     !data.waterRecords.every(entry => validDate(entry) && positive(entry.amount)) ||
-    !data.weightLogs.every(entry => validDate(entry) && positive(entry.weight)) || !Array.isArray(data.guidelines)) {
+    !data.weightLogs.every(entry => validDate(entry) && positive(entry.weight)) || !Array.isArray(data.guidelines) ||
+    (data.customMealPlanDays !== undefined && !validCustomPlans(data.customMealPlanDays)) ||
+    (data.mealFavorites !== undefined && (!object(data.mealFavorites) || !Object.values(data.mealFavorites).every(value => typeof value === "boolean"))) ||
+    (data.mealPlanTemplates !== undefined && !validTemplates(data.mealPlanTemplates))) {
     throw new Error("Backup incompatível ou com dados inválidos.");
   }
-  return structuredClone({...data,shopping:validateShopping(data)});
+  return structuredClone({...data,customMealPlanDays:data.customMealPlanDays ?? {},mealFavorites:data.mealFavorites ?? {},
+    mealPlanTemplates:data.mealPlanTemplates ?? [],shopping:validateShopping(data)});
 }
 export function suggestions(foods, required, target) {
   if (!foods.length || required.some(foodId => !foods.some(food => food.id === foodId))) return [];
